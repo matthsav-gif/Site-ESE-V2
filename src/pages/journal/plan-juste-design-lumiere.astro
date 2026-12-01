@@ -1,0 +1,55 @@
+---
+import GuidePage from "../../components/v3/GuidePage.astro";
+const faq = [
+  ["Pourquoi le design lumière dépend-il autant du plan ?", "Parce qu'une lumière tient sur des choses très concrètes : positions, puissances, alimentations, points d'accroche, temps de réglage. Si ces choix sont posés tôt sur un plan fiable, la technique sert l'intention. S'ils arrivent le jour du montage, c'est l'intention qui se plie."],
+  ["Que permet l'encodage avant d'arriver sur site ?", "Avec un fichier de scène et un visualiseur, une grande partie de la conduite lumière s'écrit en amont. Le temps gagné sur place va à ce qui ne se prépare pas : les ajustements avec les artistes. À condition d'encoder sur des plans fiables, avec la bonne liste de projecteurs et des positions validées."],
+  ["Pourquoi marcher le site avant de dessiner un plan ?", "Pour les détails qu'aucun fichier ne contient : la hauteur réelle sous une passerelle, la largeur d'une porte quand un flight passe tout juste, un sol qui n'est pas plat là où le plan dit qu'il l'est, le chemin que les équipes prendront vraiment."],
+];
+---
+<GuidePage
+  label="Journal de terrain"
+  title="Design lumière et plan : tout repart du même fichier · ESE"
+  description="Points d'accroche, encodage, repérage : pourquoi le design lumière et le bureau d'études d'ESE travaillent sur le même plan, relevé sur le terrain."
+  kicker="Journal de terrain · Décembre 2026"
+  h1="La lumière se dessine<br>avant de s'allumer"
+  maj="2026-12-01"
+  answer="Une lumière se pense avec une intention, mais elle tient sur des positions, des puissances, des alimentations et des points d'accroche. Avec un fichier de scène et un visualiseur, une grande partie de la conduite s'écrit avant le site, à condition de partir d'un plan juste. Un plan juste se vérifie en marchant le site, pas seulement depuis un bureau. C'est pour cela que le design lumière, mené avec notre partenaire Beat Per Light, et le bureau d'études d'ESE travaillent sur les mêmes plans."
+  faq={faq}
+  cta="Parler de votre lumière"
+  ctaHref="/contact?type=design-lumiere"
+  related={[["Le design lumière événementiel", "/guides/design-lumiere-evenementiel"], ["La technique se décide en amont", "/journal/note-de-calcul-design-lumiere-amont"], ["Le bureau d'études ESE", "/metiers/bureau-etudes"]]}
+>
+  <h2>Le projecteur est là. Le point d'accroche, lui, n'existe pas.</h2>
+  <p>Une lumière se pense d'abord avec une intention : ce que le public doit voir, à quel moment, et ce qui reste dans l'ombre. Mais cette intention repose sur des choses très concrètes : des positions, des puissances, des alimentations, des points d'accroche, du temps de réglage.</p>
+  <p>Quand ces choix sont posés tôt, la technique sert l'intention. Quand ils arrivent le jour du montage, c'est l'intention qui se plie.</p>
+
+  <h2>Encoder avant, pour garder le site aux artistes</h2>
+  <p>Avec un fichier de scène et un visualiseur, une grande partie de la conduite lumière s'écrit avant d'arriver sur site. Ce temps gagné sert à ce qui ne se prépare pas : les ajustements avec les artistes, une fois sur place.</p>
+  <p>Encore faut-il encoder sur la bonne base. L'encodage avance bien, et le plan a changé il y a deux heures : c'est tout le travail préparé qui se décale. Pour que l'encodage tienne, il faut trois choses :</p>
+  <ul>
+    <li>des plans fiables, dans leur dernière version ;</li>
+    <li>la bonne liste de projecteurs ;</li>
+    <li>des positions validées.</li>
+  </ul>
+
+  <h2>Un plan juste se marche</h2>
+  <p>Tout repart toujours du plan. Et un plan juste ne se dessine pas seulement depuis un bureau. Avant de dessiner, nous marchons le site, pas pour la photo, mais pour les détails qu'aucun fichier ne contient :</p>
+  <ul>
+    <li>la hauteur réelle sous une passerelle ;</li>
+    <li>la largeur d'une porte quand le flight passe tout juste ;</li>
+    <li>le sol qui n'est pas plat là où le plan dit qu'il l'est ;</li>
+    <li>le chemin que les équipes vont vraiment prendre.</li>
+  </ul>
+  <p>Des heures passées sur Vectorworks, et des formations données à d'autres, mènent à la même conclusion : un plan n'est pas un dessin. C'est une promesse faite à des gens qui vont le monter à six heures du matin, souvent dans le froid, avec des contraintes de temps. Un beau plan qui ne tient pas au terrain coûte toujours plus cher qu'un plan modeste et juste, en heures, en fatigue et en nerfs.</p>
+
+  <h2>Les mêmes plans pour tout le monde</h2>
+  <p>C'est pour cela que notre design lumière, mené avec notre partenaire <a href="https://www.beatperlight.com" target="_blank" rel="noopener">Beat Per Light</a>, travaille avec la direction technique et le bureau d'études sur les mêmes plans. Les meilleurs projets sont ceux où concepteurs, monteurs et exploitants se parlent tôt, bien avant la validation. Les meilleures idées viennent souvent de quelqu'un qui va tenir la machine pendant trois semaines.</p>
+  <p>À retenir pour votre prochain projet :</p>
+  <ul>
+    <li>posez positions, puissances, alimentations et accroches avant le montage ;</li>
+    <li>encodez sur la dernière version du plan, pas sur celle qu'on vous a envoyée un jour ;</li>
+    <li>marchez le site avant de dessiner ;</li>
+    <li>faites travailler lumière, bureau d'études et direction technique sur un seul plan ;</li>
+    <li>associez tôt ceux qui monteront et exploiteront.</li>
+  </ul>
+</GuidePage>

@@ -56,6 +56,8 @@ Voir [toutes les références](${site}/references). Études de cas détaillées 
 - [Le stage manager événementiel : conduites, timing, coulisses](${site}/guides/stage-manager-evenementiel)
 
 ## Journal de terrain (retours d'exploitation)
+- [Fiche technique et arbitrages : tout se négocie avant le montage](${site}/journal/fiche-technique-arbitrage-amont)
+- [Design lumière et plan : points d'accroche, encodage, repérage du site](${site}/journal/plan-juste-design-lumiere)
 - [Accès, quai et premier jour de montage : plan d'accès, phasage, feuille de la veille](${site}/journal/acces-quai-premier-jour-montage)
 - [Une radio calme : comment se tient un plateau (communication radio, consignes, renforts)](${site}/journal/communication-radio-plateau)
 - [Météo et événement en plein air : qui décide d'arrêter, et sur quelle base](${site}/journal/meteo-evenement-plein-air)

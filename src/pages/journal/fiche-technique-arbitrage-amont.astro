@@ -1,0 +1,56 @@
+---
+import GuidePage from "../../components/v3/GuidePage.astro";
+const faq = [
+  ["Une fiche technique doit-elle demander le maximum pour garder de la marge ?", "Le sujet divise le métier. Notre position : une fiche crédible est une fiche qu'on peut honorer en entier, dont chaque ligne a été pensée par quelqu'un qui sait ce qu'elle déclenche. Tout ce qui est écrit sera attendu sur le plateau, et on n'ajuste jamais plus tard."],
+  ["Comment lire une fiche technique avant un montage ?", "Pas pour ce qui est demandé, mais pour ce que ça implique : combien de personnes pour installer, combien d'heures, quelle alimentation, quel accès, quelle interface avec le reste. Une ligne de trois mots peut coûter une demi-journée de montage. Les écarts se valident par écrit, avant le jour J."],
+  ["Qui tranche quand deux métiers veulent la même place ?", "Le désaccord est normal : direction technique, régie, sécurité et prestataires n'ont pas les mêmes responsabilités. Le vrai problème, c'est de ne pas savoir à qui revient la décision au moment où elle tombe. Coordonner, c'est faire circuler la même information et dire clairement qui décide quoi."],
+];
+---
+<GuidePage
+  label="Journal de terrain"
+  title="Fiche technique et arbitrages : tout se négocie avant le montage · ESE"
+  description="Fiche technique, validations, arbitrages entre métiers : comment la direction technique d'ESE règle les écarts en amont, pour que le jour J ne soit pas une négociation."
+  kicker="Journal de terrain · Décembre 2026"
+  h1="« C'est écrit dans la fiche » :<br>tout se négocie avant"
+  maj="2026-12-01"
+  answer="Une fiche technique n'est pas une liste de souhaits : c'est ce que l'équipe artistique s'attend à trouver et ce que la production s'est engagée à fournir. Tout ce qui est écrit sera attendu sur le plateau, tout ce qui ne l'est pas sera discuté au pire moment. La fiche se lit donc pour ce qu'elle implique, les écarts se valident par écrit, et chaque arbitrage a un responsable connu avant le montage. C'est ce travail d'interface que tient la direction technique d'ESE."
+  faq={faq}
+  cta="Préparer votre fiche technique"
+  ctaHref="/contact?type=direction-technique"
+  related={[["Le directeur technique événementiel", "/guides/directeur-technique-evenementiel"], ["Deux camions, une porte : le montage se joue la veille", "/journal/acces-quai-premier-jour-montage"], ["Du plan au terrain : piloter, pas seulement planifier", "/journal/planning-pilotage-production"]]}
+>
+  <h2>La phrase que personne ne veut entendre le jour J</h2>
+  <p>« C'est écrit dans la fiche technique. » D'un côté comme de l'autre, cette phrase signale toujours la même chose : un écart découvert trop tard, à un moment où plus personne n'a le temps d'en discuter.</p>
+  <p>Une fiche technique engage celui qui l'écrit comme celui qui la reçoit. Pour l'équipe artistique, c'est ce qu'elle s'attend à trouver. Pour la production, c'est ce qu'elle s'est engagée à fournir. Tout ce qui est écrit sera attendu sur le plateau. Tout ce qui ne l'est pas sera discuté à une heure où personne n'en a envie.</p>
+
+  <h2>Remplir « au cas où » ne protège personne</h2>
+  <p>Le réflexe courant, c'est de demander large : gonfler les quantités, ajouter des lignes par sécurité, en se disant qu'on ajustera plus tard. Sur site, on n'ajuste jamais plus tard. Le matériel est là, le temps aussi, et plus personne ne sait très bien pourquoi telle ligne a été demandée. Parfois, celui qui l'a écrite n'est même plus sur le projet.</p>
+  <p>Le métier est partagé : pour certains, une fiche doit demander le maximum pour garder de la marge. Pour nous, une fiche crédible est une fiche qu'on peut honorer en entier, dont chaque ligne a été pensée par quelqu'un qui sait ce qu'elle déclenche.</p>
+
+  <h2>Lire une fiche pour ce qu'elle implique</h2>
+  <p>Une ligne de trois mots peut coûter une demi-journée de montage. Nous lisons donc chaque demande à travers ses conséquences :</p>
+  <ul>
+    <li>combien de personnes pour l'installer ;</li>
+    <li>combien d'heures ;</li>
+    <li>quelle alimentation ;</li>
+    <li>quel accès ;</li>
+    <li>quelle interface avec le reste du plateau.</li>
+  </ul>
+  <p>Ensuite, la méthode est simple : lire tôt, poser les questions, valider les écarts par écrit. Et quand il faut adapter, arriver avec une solution, pas avec une excuse. Une fiche négociée en amont fait gagner un temps qu'aucune équipe ne rattrapera sur site.</p>
+
+  <h2>Valider avant la commande, pas après la pose</h2>
+  <p>Le même principe vaut pour tout ce qui doit être vérifié. Quand la question « est-ce que c'était validé ? » arrive une fois le décor posé, toute solution devient plus coûteuse et plus compliquée, et tout le monde regarde le planning en serrant les dents.</p>
+  <p>Le bon moment, c'est avant la commande : quelles prescriptions, quelles validations, quelles preuves seront demandées. Ce n'est pas la question la plus agréable en réunion. C'est pourtant elle qui rend le terrain fluide.</p>
+
+  <h2>Qui tranche quand le son et le décor veulent la même place ?</h2>
+  <p>Sur un site, chacun a raison depuis son poste. Direction technique, régie, sécurité et prestataires n'ont pas les mêmes responsabilités, et c'est très bien. Le problème n'est pas le désaccord : c'est de ne pas savoir à qui revient la décision au moment où elle tombe.</p>
+  <p>Coordonner, ce n'est pas remplacer les métiers. C'est faire circuler la même information et dire clairement qui décide quoi. Chez ESE, ce travail commence rarement au montage : il commence dans les documents échangés trois semaines plus tôt.</p>
+  <p>À retenir pour votre prochaine production :</p>
+  <ul>
+    <li>une fiche technique est un engagement, pas une liste de courses ;</li>
+    <li>chaque ligne se lit en personnes, en heures, en alimentation, en accès et en interfaces ;</li>
+    <li>les écarts se valident par écrit, avant le jour J, avec une solution sur la table ;</li>
+    <li>les validations se posent avant la commande, pas après la pose ;</li>
+    <li>pour chaque arbitrage entre métiers, on sait à l'avance qui décide.</li>
+  </ul>
+</GuidePage>
