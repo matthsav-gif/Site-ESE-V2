@@ -133,3 +133,7 @@ Reste ouvert : constat 1 (tâches planifiées, à recréer depuis une session en
 ## Suite du 26 novembre
 
 Constat 10 (titres et descriptions) corrigé par la PR 3. Constat 14 (CSP) traité : en-tête Content-Security-Policy dans `vercel.json` sur tout le site sauf `/v/` (visite 3D, qui charge des bibliothèques externes). Scripts : ceux du site plus les trois scripts en ligne, autorisés par leur empreinte. `npm run check` refuse le déploiement si un script en ligne change sans que son empreinte soit ajoutée. Test local : `node scripts/servir-dist-csp.mjs`.
+
+## Suite du 4 décembre
+
+Session autonome sur la branche `session-2026-12-04` : fil d Ariane structuré (BreadcrumbList) sur les 64 pages internes, alertes non bloquantes dans `npm run check` (titre de plus de 65 caractères, description de plus de 170, fil d Ariane absent), titre de l article « fiche technique » ramené de 70 à 55 caractères, deux tirets longs retirés de la prose anglaise. Feuille de route créée : `ROADMAP.md`.
