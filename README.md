@@ -1,4 +1,4 @@
-# Site ESE — Event & Safety Engineering
+# Site ESE · Event & Safety Engineering
 
 Site statique **Astro** pour `ese-techsolutions.com`. Porté depuis la maquette React validée, design et contenus conservés.
 
@@ -25,14 +25,16 @@ src/
   data/v3.js            ← contenus du site (FR et EN) : références, fiches, métiers, offre, FAQ, SEO
   data/site.js          ← coordonnées, adresse du formulaire, textes des pages légales (site.en.js : anglais)
   data/avis-google.json ← avis Google affichés sur l'accueil
-  pages/                ← 65 pages : accueil, métiers, références, guides, journal, pages légales, /en
+  pages/                ← 67 pages : accueil, métiers, références, guides, journal, pages légales, /en
   components/v3/        ← gabarits des pages (accueil, métier, fiche référence, guide, contact…)
-  layouts/BaseLayout    ← <head>, SEO, données structurées
+  layouts/BaseLayout    ← <head>, SEO, données structurées, fil d'Ariane
   styles/ese.css        ← charte graphique et polices
 public/
   images/  fonts/  ese.js (menu, filtres, lightbox)
-scripts/verifier-site.mjs ← contrôle du site construit (liens, titres, h1)
-vercel.json             ← en-têtes, cache, redirections
+  v/                    ← visite 3D du FDL (page autonome, hors charte et hors CSP)
+scripts/verifier-site.mjs    ← contrôle du site construit (liens, titres, h1, scripts autorisés par la CSP)
+scripts/servir-dist-csp.mjs  ← sert dist/ en local avec la CSP, pour la tester (port 4345)
+vercel.json             ← en-têtes de sécurité (dont CSP), cache, redirections, commande de build
 ```
 
 ## Mise en ligne
@@ -43,4 +45,17 @@ Un push sur `main` met en production sur Vercel (projet `site-ese-yirw`). Chaque
 npm run check    # construit le site puis contrôle liens, titres, descriptions et h1
 ```
 
-Rapport d'audit : `AUDIT-5.2.md`.
+Vercel lance lui-même `npm run check` à chaque déploiement : un défaut bloque la mise en ligne. Les points « à reprendre » (titre trop long, par exemple) sont affichés sans bloquer.
+
+## Si un script en ligne change
+
+La CSP de `vercel.json` autorise chaque script écrit dans une page par son empreinte. Si le contrôle dit « script en ligne absent de la CSP », copier l'empreinte indiquée dans `script-src` de `vercel.json`, puis relancer `npm run check`.
+
+## Automatismes
+
+Quatre tâches planifiées font vivre le site (post Google du lundi, avis Google du mardi, guide du 10, relevé de visibilité du 1er) et une cinquième publie le Journal de terrain le 1er et le 15. Leurs journaux sont dans `~/Documents/Claude/ese-journaux/`.
+
+## Documents
+
+- `ROADMAP.md` : ce qui est fait, ce qui est prévu, ce qui attend une décision.
+- `AUDIT-5.2.md` : audit de novembre 2026 et suites.

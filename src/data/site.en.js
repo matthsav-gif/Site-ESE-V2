@@ -170,7 +170,7 @@ export const METIER_DATA = {
   "expertise-securite": {
     n: "03", eyebrow: "Service · Safety expertise",
     h1: "Safety expertise, ERP & authorities.",
-    sub: "Fire safety reports and support before authorities — from an event expert, not a generalist inspection body.",
+    sub: "Fire safety reports and support before authorities, from an event expert, not a generalist inspection body.",
     media: { label: "Stadium crowd, ERP safety challenge", src: "/images/stade-foule.webp", alt: "Packed stands and floor at the Stade de France during a concert, public safety challenge", variant: "navy" },
     heroSlides: [
       { src: "/images/expertise-securite/arena.webp", alt: "Arena in event configuration, ERP type L" },
@@ -200,7 +200,7 @@ export const METIER_DATA = {
     ops: ["Prefecture (Préfecture)", "City hall (Mairie)", "Safety commission (Commission de sécurité)", "Fire & rescue service (SDIS)"],
     model: [
       "This can be a single fire safety report and one safety commission hearing. Or a long-term engagement: the safety governance of a venue, multi-year support for a festival, a cultural venue undergoing transformation.",
-      "In every case, ESE remains the operator's technical point of contact before the authorities — expert support that knows the field, not one more layer of inspection.",
+      "In every case, ESE remains the operator's technical point of contact before the authorities, expert support that knows the field, not one more layer of inspection.",
     ],
     projet: "Safety expertise",
   },

@@ -12,6 +12,8 @@ walk(DIST);
 
 const existe = (u) => { u = u.split("#")[0].split("?")[0]; return !u || files.has(u) || files.has(u.replace(/\/$/, "") + "/index.html") || files.has(u + ".html"); };
 const erreurs = [];
+const alertes = []; // signalées sans bloquer la mise en ligne
+const decode = (t) => t.replace(/&amp;/g, "&").replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 const titres = new Map(), descs = new Map();
 const pages = [...files].filter((f) => f.endsWith(".html"));
 
@@ -29,6 +31,11 @@ for (const f of pages) {
   if (!desc) erreurs.push(`${url} : pas de description`);
   if (h1 !== 1) erreurs.push(`${url} : ${h1} h1 (attendu 1)`);
   if (!/rel="canonical"/.test(s)) erreurs.push(`${url} : pas de canonical`);
+  if (!horsCsp(f)) {
+    if (titre && decode(titre).length > 65) alertes.push(`${url} : titre de ${decode(titre).length} caractères (65 au plus pour Google)`);
+    if (desc && decode(desc).length > 170) alertes.push(`${url} : description de ${decode(desc).length} caractères (170 au plus)`);
+    if (url !== "/" && url !== "/en/" && !f.startsWith("/404") && !/"BreadcrumbList"/.test(s)) alertes.push(`${url} : pas de fil d'Ariane structuré`);
+  }
   if (titre) titres.set(titre, [...(titres.get(titre) || []), url]);
   if (desc) descs.set(desc, [...(descs.get(desc) || []), url]);
   for (const m of s.matchAll(/application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1]); } catch { erreurs.push(`${url} : données structurées illisibles`); } }
@@ -51,4 +58,5 @@ for (const [d, u] of descs) if (u.length > 1) erreurs.push(`description en doubl
 if (pages.length < 60) erreurs.push(`seulement ${pages.length} pages construites (au moins 60 attendues)`);
 
 if (erreurs.length) { console.error(`${erreurs.length} défaut(s) :\n- ` + erreurs.join("\n- ")); process.exit(1); }
+if (alertes.length) console.log(`${alertes.length} point(s) à reprendre (non bloquant) :\n- ` + alertes.join("\n- "));
 console.log(`Site contrôlé : ${pages.length} pages, aucun défaut.`);

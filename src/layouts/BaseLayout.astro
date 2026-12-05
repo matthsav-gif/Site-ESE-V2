@@ -94,7 +94,24 @@ const siteLd = {
   inLanguage: lang === "en" ? "en-GB" : "fr-FR",
 };
 
-const allSchema = [orgLd, siteLd, ...schema];
+// Fil d'Ariane pour Google : Accueil > Rubrique > Page, déduit de l'adresse. Rien sur l'accueil ni la 404.
+const RUBRIQUES = {
+  fr: { metiers: "Métiers", references: "Références", guides: "Guides", journal: "Journal de terrain" },
+  en: { metiers: "Services", references: "References", guides: "Guides", journal: "Field journal" },
+};
+const segs = frPath.split("/").filter(Boolean);
+const prefixe = lang === "en" ? "/en" : "";
+const nomPage = title.split(" · ")[0].trim();
+const fil = [{ name: lang === "en" ? "Home" : "Accueil", item: hrefLang(prefixe || "/") }];
+if (segs.length === 2 && RUBRIQUES[lang]?.[segs[0]]) fil.push({ name: RUBRIQUES[lang][segs[0]], item: hrefLang(`${prefixe}/${segs[0]}`) });
+if (segs.length) fil.push({ name: segs.length === 1 && RUBRIQUES[lang]?.[segs[0]] ? RUBRIQUES[lang][segs[0]] : nomPage, item: canonical });
+const filLd = segs.length && !frPath.startsWith("/404") && segs.length <= 2 ? [{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: fil.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.name, item: x.item })),
+}] : [];
+
+const allSchema = [orgLd, siteLd, ...filLd, ...schema];
 ---
 <!DOCTYPE html>
 <html lang={lang}>
