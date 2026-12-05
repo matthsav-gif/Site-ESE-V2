@@ -32,9 +32,7 @@ Mise à jour : 4 décembre 2026. Site : https://ese-techsolutions.com
 |---|---|---|
 | Relevé IA | Perplexity exige maintenant un compte : le relevé mensuel ne mesure plus les IA | Créer un compte Perplexity neutre dédié au relevé, ou basculer sur une IA consultable sans compte |
 | Visite 3D du FDL | Elle est hébergée sur le site ESE, sans CSP, avec des bibliothèques chargées depuis des sites externes | Si elle reste plus de quelques semaines, héberger les bibliothèques sur le site et lui appliquer la CSP, ou la déplacer sur le site du FDL |
-| Images inutilisées | 53 fichiers de `public/images` (15 Mo) ne sont plus appelés par aucune page | Les retirer après avoir vérifié qu'aucun post LinkedIn ou Google ne pointe dessus |
 | Tirets longs | Les étiquettes du design (« 02 — Nos métiers », « ESE — Du plan au terrain ») gardent le tiret long de la maquette | Les remplacer par un point médian ou une barre si la règle « pas de tiret long » vaut aussi pour ces étiquettes |
-| Branches git | 20 anciennes branches déjà fusionnées restent sur GitHub | Les supprimer (sans effet sur le site) |
 | Études de cas | 6 références sur 19 ont une fiche détaillée | Choisir les 2 ou 3 prochaines et fournir les faits (dates, jauges, périmètre ESE) |
 | Journal en anglais | Le Journal de terrain n'existe qu'en français | À traduire seulement si une clientèle anglophone est visée |
 
@@ -44,3 +42,9 @@ Mise à jour : 4 décembre 2026. Site : https://ese-techsolutions.com
 - ESE « rédige » les notices de sécurité. Beat Per Light est un partenaire régulier. Pas de mention de la venue du Pape dans les posts.
 - Pas de livrables clients sur le site. Pas de marque IA dans les fichiers image.
 - Titres de 65 caractères au plus, descriptions de 170 au plus.
+
+## Ménage du 5 décembre 2026
+
+- 66 images jamais appelées retirées de `public/images` (18,7 Mo). Copie dans `ese-site-audit/images-retirees-2026-12-05.zip`, et dans l'historique git.
+- Les quatre logos à la racine de `public` sont gardés : aucune page ne les appelle, mais une signature de mail ou une fiche externe peut pointer dessus.
+- Branches déjà fusionnées supprimées sur GitHub. L'ancien site V2 reste accessible par l'étiquette `sauvegarde-site-v2-2026-10-13`.
