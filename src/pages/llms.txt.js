@@ -54,6 +54,7 @@ Voir [toutes les références](${site}/references). Études de cas détaillées 
 - [Le régisseur général événementiel : rôle, renfort à la journée](${site}/guides/regisseur-general-evenementiel)
 - [Le design lumière événementiel : du brief au plan feux](${site}/guides/design-lumiere-evenementiel)
 - [Le stage manager événementiel : conduites, timing, coulisses](${site}/guides/stage-manager-evenementiel)
+- [Le synoptique technique d'un événement : électrique, audio, vidéo, réseau, différence avec le plan d'implantation](${site}/guides/synoptique-technique-evenement)
 
 ## Journal de terrain (retours d'exploitation)
 - [Fiche technique et arbitrages : tout se négocie avant le montage](${site}/journal/fiche-technique-arbitrage-amont)

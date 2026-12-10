@@ -1,0 +1,48 @@
+---
+import GuidePage from "../../components/v3/GuidePage.astro";
+const faq = [
+  ["Quelle différence entre un synoptique et un plan d'implantation ?", "Le plan d'implantation dit où sont les équipements dans l'espace. Le synoptique dit comment ils sont reliés : qui alimente quoi, quel signal part d'où et arrive où, par quel câble et quel boîtier. Les deux se complètent et se lisent ensemble."],
+  ["Qui a besoin d'un synoptique ?", "Les prestataires son, lumière, vidéo, énergie et réseau, pour préparer le matériel et le câblage ; la régie et la direction technique, pour piloter le montage et dépanner ; le lieu, pour comprendre ce qui se branche chez lui. Un prestataire peut aussi le demander pour chiffrer juste."],
+  ["Peut-on commander seulement un synoptique ?", "Oui. C'est une mission ciblée courante pour notre bureau d'études : un synoptique électrique, audio, vidéo ou réseau pour un prestataire, sans prendre toute la direction technique de l'événement."],
+];
+---
+<GuidePage
+  title="Synoptique technique d'un événement : à quoi il sert · ESE"
+  description="Synoptique électrique, audio, vidéo et réseau d'un événement : ce qu'il montre, en quoi il complète le plan d'implantation, qui s'en sert et quand le faire."
+  kicker="Guide · Bureau d'études"
+  h1="Le synoptique technique<br>d'un événement"
+  maj="2026-12-10"
+  answer="Un synoptique est le schéma des liaisons d'un dispositif technique : il montre comment l'énergie, le son, l'image et le réseau circulent d'un équipement à l'autre, sans se soucier de leur position dans l'espace. Il complète le plan d'implantation, sert aux prestataires pour préparer le matériel et le câblage, et à la régie pour monter et dépanner vite. ESE le produit sous ConnectCAD."
+  faq={faq}
+  cta="Demander un synoptique"
+  ctaHref="/contact?type=bureau-etudes"
+  related={[["La note de calcul de structure", "/guides/note-de-calcul-structure-evenementielle"], ["Le directeur technique", "/guides/directeur-technique-evenementiel"], ["Notre bureau d'études", "/metiers/bureau-etudes"]]}
+>
+  <h2>Ce que montre un synoptique</h2>
+  <p>Un plan d'implantation répond à la question « où ? ». Le synoptique répond à la question « relié à quoi ? ». Chaque équipement y figure comme un bloc, avec ses entrées et ses sorties, et chaque liaison comme un trait : du point de départ au point d'arrivée, en passant par les boîtiers, les répartiteurs et les régies.</p>
+
+  <h2>Les quatre synoptiques courants</h2>
+  <ul>
+    <li><strong>Électrique</strong> : de la source d'énergie aux armoires, puis aux départs vers chaque poste (son, lumière, vidéo, régies, restauration).</li>
+    <li><strong>Audio</strong> : des micros et sources jusqu'aux consoles, puis aux systèmes de diffusion et aux retours.</li>
+    <li><strong>Vidéo</strong> : des caméras et sources jusqu'à la régie, puis aux écrans, projecteurs et enregistrements.</li>
+    <li><strong>Réseau</strong> : les liaisons de données entre consoles, régies, équipements pilotés et postes d'exploitation.</li>
+  </ul>
+
+  <h2>À quoi il sert</h2>
+  <ul>
+    <li>Préparer le bon matériel et le bon câblage avant d'arriver sur site.</li>
+    <li>Vérifier que rien ne manque : une sortie non câblée, une liaison sans secours, un poste sans alimentation.</li>
+    <li>Donner une base commune aux prestataires, qui parlent tous du même schéma.</li>
+    <li>Monter plus vite et dépanner sans chercher : on sait d'où vient un signal et par où il passe.</li>
+  </ul>
+
+  <h2>Quand le faire</h2>
+  <p>Le synoptique se construit une fois les équipements choisis et l'implantation arrêtée, avant la préparation du matériel chez les prestataires. Il évolue ensuite avec le projet : chaque changement de matériel ou d'implantation doit y être reporté, sinon le schéma ne correspond plus au terrain.</p>
+
+  <h2>Avec quoi le faire</h2>
+  <p>Nous dessinons les synoptiques sous ConnectCAD, dans l'environnement Vectorworks où sont aussi faits les plans d'implantation et les plans de rigging. Le schéma et le plan restent ainsi cohérents d'un document à l'autre.</p>
+
+  <h2>Ce que fait ESE</h2>
+  <p>Notre bureau d'études produit les synoptiques électriques, audio, vidéo et réseau, en mission ciblée pour un prestataire ou au sein d'une direction technique complète. Nous les relions aux plans d'implantation et au dossier technique de l'événement, à Paris et partout en France.</p>
+</GuidePage>

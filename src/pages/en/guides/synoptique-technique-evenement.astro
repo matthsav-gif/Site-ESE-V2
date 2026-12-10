@@ -1,0 +1,49 @@
+---
+import GuidePage from "../../../components/v3/GuidePage.astro";
+const faq = [
+  ["What is the difference between a schematic and a layout plan?", "The layout plan shows where the equipment sits in the space. The schematic shows how it is connected: what powers what, where each signal starts and ends, through which cable and which box. The two complement each other and are read together."],
+  ["Who needs a schematic?", "Sound, lighting, video, power and network suppliers, to prepare equipment and cabling; production management and technical direction, to run the load-in and troubleshoot; the venue, to understand what is plugged in on site. A supplier may also ask for one to quote accurately."],
+  ["Can you order just a schematic?", "Yes. It is a common targeted assignment for our design office: a power, audio, video or network schematic for a supplier, without taking on the full technical direction of the event."],
+];
+---
+<GuidePage
+  lang="en"
+  title="Event technical schematic: what it is for · ESE"
+  description="Power, audio, video and network schematics for an event: what they show, how they complement the layout plan, who uses them and when to draw them."
+  kicker="Guide · Design office"
+  h1="The technical schematic<br>of an event"
+  maj="2026-12-10"
+  answer="A schematic is the diagram of a technical system's connections: it shows how power, sound, image and network flow from one piece of equipment to the next, regardless of where they sit in the space. It complements the layout plan, helps suppliers prepare equipment and cabling, and lets production set up and troubleshoot fast. ESE draws them in ConnectCAD."
+  faq={faq}
+  cta="Request a schematic"
+  ctaHref="/en/contact?type=bureau-etudes"
+  related={[["The structural calculation note", "/en/guides/note-de-calcul-structure-evenementielle"], ["The technical director", "/en/guides/directeur-technique-evenementiel"], ["Our design office", "/en/metiers/bureau-etudes"]]}
+>
+  <h2>What a schematic shows</h2>
+  <p>A layout plan answers "where?". A schematic answers "connected to what?". Each piece of equipment appears as a block with its inputs and outputs, and each connection as a line: from start point to end point, through boxes, splitters and control rooms.</p>
+
+  <h2>The four usual schematics</h2>
+  <ul>
+    <li><strong>Power</strong>: from the energy source to the distribution boards, then to each feed (sound, lighting, video, control rooms, catering).</li>
+    <li><strong>Audio</strong>: from microphones and sources to the consoles, then to the PA and monitors.</li>
+    <li><strong>Video</strong>: from cameras and sources to the control room, then to screens, projectors and recorders.</li>
+    <li><strong>Network</strong>: data links between consoles, control rooms, controlled equipment and operator stations.</li>
+  </ul>
+
+  <h2>What it is for</h2>
+  <ul>
+    <li>Prepare the right equipment and cabling before arriving on site.</li>
+    <li>Check nothing is missing: an unwired output, a link without backup, a station without power.</li>
+    <li>Give suppliers a common reference: everyone works from the same diagram.</li>
+    <li>Set up faster and troubleshoot without searching: you know where a signal comes from and where it goes.</li>
+  </ul>
+
+  <h2>When to draw it</h2>
+  <p>The schematic is built once the equipment is chosen and the layout is fixed, before suppliers prepare their kit. It then evolves with the project: every change of equipment or layout must be carried over, otherwise the diagram no longer matches the site.</p>
+
+  <h2>What we draw it with</h2>
+  <p>We draw schematics in ConnectCAD, within the Vectorworks environment where layout plans and rigging plans are also produced. The diagram and the plan stay consistent from one document to the next.</p>
+
+  <h2>What ESE does</h2>
+  <p>Our design office produces power, audio, video and network schematics, as a targeted assignment for a supplier or within a full technical direction. We link them to the layout plans and the event's technical file, in Paris and across France.</p>
+</GuidePage>
