@@ -53,9 +53,9 @@ ${I.l}
 
 ${I.items.map((x) => `- ${x}`).join("\n")}
 
-# SOCLE® et partenariats
+# SOCLE et partenariats
 
-SOCLE® est la méthode propriétaire d'ESE (marque déposée à l'INPI) de transformation opérationnelle des bureaux d'études événementiels et des agences créatives autour de l'environnement Vectorworks : organisation des fichiers, gabarits, conventions de nommage, workflows ConnectCAD, Braceworks et MVR, transmission et onboarding. ESE accompagne aussi la transformation organisationnelle des structures créatives en partenariat avec COBEL® Développeur de culture.
+SOCLE est la méthode propriétaire d'ESE de transformation opérationnelle des bureaux d'études événementiels et des agences créatives autour de l'environnement Vectorworks : organisation des fichiers, gabarits, conventions de nommage, workflows ConnectCAD, Braceworks et MVR, transmission et onboarding. ESE accompagne aussi la transformation organisationnelle des structures créatives en partenariat avec COBEL® Développeur de culture.
 
 # À propos
 

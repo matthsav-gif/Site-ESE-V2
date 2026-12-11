@@ -19,7 +19,7 @@ export const T = {
       big: "Du plan au terrain",
       about: "Production technique événementielle. Direction technique, bureau d'études, design lumière, régie générale, stage management et expertise sécurité, en mission globale ou en renfort ciblé.",
       metiers: "Métiers", ese: "ESE", contact: "Contact",
-      links: [["/references", "Références"], ["/methodes-partenariats", "Approche & méthodes"], ["/socle", "SOCLE®"], ["/guides", "Guides pratiques"], ["/journal", "Journal de terrain"], ["/qui-sommes-nous", "À propos"], ["/contact", "Contact"]],
+      links: [["/references", "Références"], ["/methodes-partenariats", "Approche & méthodes"], ["/socle", "SOCLE"], ["/guides", "Guides pratiques"], ["/journal", "Journal de terrain"], ["/qui-sommes-nous", "À propos"], ["/contact", "Contact"]],
       fse: "FSE · Ingénierie incendie",
       nmd: "NOT MY DPT · Stickers pour techniciens",
       legal: [["/mentions-legales", "Mentions légales"], ["/cgv", "CGV"], ["/confidentialite", "Confidentialité"]],
@@ -40,7 +40,7 @@ export const T = {
       big: "From plan to field",
       about: "Event technical production. Technical direction, engineering, lighting design, production management, stage management and safety expertise, as a full mission or targeted support.",
       metiers: "Services", ese: "ESE", contact: "Contact",
-      links: [["/en/references", "References"], ["/en/methodes-partenariats", "Approach & methods"], ["/en/socle", "SOCLE®"], ["/en/guides", "Practical guides"], ["/en/qui-sommes-nous", "About"], ["/en/contact", "Contact"]],
+      links: [["/en/references", "References"], ["/en/methodes-partenariats", "Approach & methods"], ["/en/socle", "SOCLE"], ["/en/guides", "Practical guides"], ["/en/qui-sommes-nous", "About"], ["/en/contact", "Contact"]],
       fse: "FSE · Fire engineering",
       nmd: "NOT MY DPT · Stickers for stage crew",
       legal: [["/mentions-legales", "Legal notice"], ["/en/cgv", "Terms of sale"], ["/confidentialite", "Privacy"]],
@@ -269,7 +269,7 @@ export const FAQ3 = {
     ["Pouvez-vous rédiger une notice de sécurité ERP ?", "Oui. Nous rédigeons les notices de sécurité ERP (types CTS, PA, L, T) et accompagnons l'organisateur en commission de sécurité, face à la préfecture, la mairie et le SDIS. Notre fondateur est titulaire de la qualification AP2 de l'ENSOSP. Les vérifications réglementaires restent confiées aux organismes agréés, que nous coordonnons."],
     ["Fournissez-vous le matériel ?", "Notre rôle est la conception, la coordination et le pilotage. Nous choisissons et coordonnons les prestataires qui fournissent le matériel, selon ce qui est prévu au contrat."],
     ["Intervenez-vous en province et à l'international ?", "Oui. Nous sommes basés à Paris et intervenons partout en France et à l'international : tournées, festivals, sommets institutionnels."],
-    ["Qu'est-ce que SOCLE® ?", "SOCLE® est la méthode propriétaire d'ESE (marque déposée à l'INPI) pour structurer la production technique des bureaux d'études et agences sur l'écosystème Vectorworks."],
+    ["Qu'est-ce que SOCLE ?", "SOCLE est la méthode propriétaire d'ESE pour structurer la production technique des bureaux d'études et agences sur l'écosystème Vectorworks."],
   ],
   en: [
     ["Do you also take on small assignments?", "Yes. We work on Olympic ceremonies and stadium tours just as readily as on mid-scale events, product launches or confidential operations. The brief defines the scope, not the size."],
@@ -277,7 +277,7 @@ export const FAQ3 = {
     ["Can you write an ERP fire safety report?", "Yes. We write ERP fire safety reports (types CTS, PA, L, T) and support the organiser at safety commission hearings, before the prefecture, city hall and fire & rescue service. Our founder holds the AP2 qualification from ENSOSP. Regulatory inspections remain with accredited bodies, which we coordinate."],
     ["Do you supply the equipment?", "Our role is design, coordination and management. We select and coordinate the suppliers who provide the equipment, as set out in the contract."],
     ["Do you work outside Paris and internationally?", "Yes. We are based in Paris and work anywhere in France and internationally: tours, festivals, institutional summits."],
-    ["What is SOCLE®?", "SOCLE® is ESE's proprietary method (trademark registered with the INPI) for structuring the technical production of design offices and agencies on the Vectorworks ecosystem."],
+    ["What is SOCLE?", "SOCLE is ESE's proprietary method for structuring the technical production of design offices and agencies on the Vectorworks ecosystem."],
   ],
 };
 

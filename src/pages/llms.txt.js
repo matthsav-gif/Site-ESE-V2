@@ -35,8 +35,8 @@ Voir [toutes les références](${site}/references). Études de cas détaillées 
 
 ## Méthodes & partenariats
 
-- [Approche & méthodes](${site}/methodes-partenariats): une production en cinq temps (concevoir, préparer, coordonner, exploiter, livrer), SOCLE® et le partenariat COBEL®.
-- [SOCLE®](${site}/socle): méthode propriétaire d'ESE (marque déposée INPI) de transformation opérationnelle des bureaux d'études et agences sur l'écosystème Vectorworks.
+- [Approche & méthodes](${site}/methodes-partenariats): une production en cinq temps (concevoir, préparer, coordonner, exploiter, livrer), SOCLE et le partenariat COBEL®.
+- [SOCLE](${site}/socle): méthode propriétaire d'ESE de transformation opérationnelle des bureaux d'études et agences sur l'écosystème Vectorworks.
 
 ## Pages
 

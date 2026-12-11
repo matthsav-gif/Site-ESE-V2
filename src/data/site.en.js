@@ -8,7 +8,7 @@ export const CONTACT = {
   adresse2: "75001 Paris",
   linkedinEntreprise: "https://www.linkedin.com/company/event-safety-engineering/",
   linkedinMatthieu: "https://www.linkedin.com/in/matthieu-savatier/",
-  socle: "https://socle.example", // ⚠ URL site SOCLE® dédié à confirmer
+  socle: "https://socle.example", // ⚠ URL site SOCLE dédié à confirmer
   cobel: "https://www.cobel.fr/",
   // Form submission endpoint (Formspree / Resend / backend).
   // Leave empty = demo mode (validation + confirmation message, no actual send).
@@ -240,8 +240,8 @@ export const FAQ = [
     a: "Yes. ESE is based in Paris but operates anywhere in France and internationally, depending on the project: tours, festivals, institutional summits.",
   },
   {
-    q: "What is SOCLE®?",
-    a: "SOCLE® is ESE's proprietary method (registered trademark at the INPI, France's national IP office) for structuring the technical production of engineering offices and agencies on the Vectorworks ecosystem. It is aimed at organisations looking to move from an installed tool to a true production system.",
+    q: "What is SOCLE?",
+    a: "SOCLE is ESE's proprietary method for structuring the technical production of engineering offices and agencies on the Vectorworks ecosystem. It is aimed at organisations looking to move from an installed tool to a true production system.",
   },
 ];
 
@@ -268,8 +268,8 @@ export const SEO = {
     description: "ESE productions: Paris 2024 Olympic & Paralympic ceremonies, stadium tours, luxury fashion shows, institutional summits, international DJ sets.",
   },
   methodes: {
-    title: "Approach & methods · SOCLE® · COBEL® · ESE",
-    description: "Our five-stage approach: design, prepare, coordinate, operate, deliver. ESE publishes SOCLE® and partners with COBEL® Développeur de culture.",
+    title: "Approach & methods · SOCLE · COBEL® · ESE",
+    description: "Our five-stage approach: design, prepare, coordinate, operate, deliver. ESE publishes SOCLE and partners with COBEL® Développeur de culture.",
   },
   qui: {
     title: "Matthieu Savatier, founder of ESE · Event & Safety Engineering",
