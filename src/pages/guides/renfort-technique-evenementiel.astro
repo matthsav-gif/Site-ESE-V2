@@ -1,0 +1,45 @@
+---
+import GuidePage from "../../components/v3/GuidePage.astro";
+const faq = [
+  ["Pour combien de temps peut-on prendre un renfort ?", "De quelques jours à toute la durée d'un montage, d'une exploitation et d'un démontage. Le renfort se cale sur la phase où l'équipe en place manque de bras ou d'expérience, pas sur un forfait fixe."],
+  ["Quels profils peut-on prendre en renfort ?", "Un régisseur général, un stage manager ou un directeur technique, qui s'intègrent à votre équipe. Le renfort peut aussi porter sur un livrable de bureau d'études ou une question de sécurité, sous forme de mission ciblée."],
+  ["Qui dirige le renfort sur place ?", "Vous. Le renfort travaille au sein de votre équipe, sous la direction de votre production ou de votre direction technique. Il prend un périmètre clair, défini avant son arrivée, et vous rend compte."],
+];
+---
+<GuidePage
+  title="Renfort technique événementiel à la journée · ESE"
+  description="Prendre un régisseur, un stage manager ou un directeur technique en renfort pour quelques jours : quand c'est utile, ce qu'il faut préparer, comment il s'intègre."
+  kicker="Guide · Renfort"
+  h1="Le renfort technique<br>à la journée"
+  maj="2026-12-11"
+  answer="Le renfort technique à la journée consiste à intégrer, pour quelques jours, un régisseur général, un stage manager ou un directeur technique dans une équipe en place. Il est utile lors d'un pic de charge, sur un site inhabituel ou quand l'équipe manque d'un profil précis. Pour qu'il soit efficace dès la première heure, son périmètre et ses documents se préparent avant son arrivée."
+  faq={faq}
+  cta="Demander un renfort"
+  ctaHref="/contact?format=renfort"
+  related={[["Le régisseur général", "/guides/regisseur-general-evenementiel"], ["Le stage manager", "/guides/stage-manager-evenementiel"], ["Le directeur technique", "/guides/directeur-technique-evenementiel"], ["Journal : la logistique staff", "/journal/logistique-staff-evenementiel"]]}
+>
+  <h2>Quand prendre un renfort</h2>
+  <ul>
+    <li>Un pic de charge : plusieurs événements en même temps, ou un montage plus long que prévu.</li>
+    <li>Un site inhabituel pour l'équipe : stade, plein air, lieu patrimonial, salle jamais exploitée.</li>
+    <li>Un profil qui manque : un stage manager pour un plateau minuté, un régisseur général pour tenir les accès.</li>
+    <li>Une absence à couvrir sur une période connue.</li>
+  </ul>
+
+  <h2>Renfort, mission ciblée ou production complète</h2>
+  <p>Le renfort apporte une personne dans votre équipe, pour quelques jours. La mission ciblée apporte un livrable précis : une note de calcul, une notice de sécurité, un plan feux, un plan d'implantation. La production complète confie toute la technique, de la conception à la restitution du lieu. Les trois se combinent : un renfort peut s'appuyer sur un plan produit en mission ciblée.</p>
+
+  <h2>Ce qu'il faut préparer avant son arrivée</h2>
+  <ul>
+    <li>Le périmètre : ce dont le renfort a la charge, et ce qui reste à votre équipe.</li>
+    <li>Les documents à jour : plan d'implantation, planning, conduite, contacts.</li>
+    <li>Les accès : badge, horaires, stationnement, radio.</li>
+    <li>Un interlocuteur unique, à qui il rend compte.</li>
+  </ul>
+
+  <h2>Les premières heures sur place</h2>
+  <p>Un renfort efficace commence par un tour du site et une lecture des documents avec l'interlocuteur désigné, puis prend son périmètre. Plus les documents sont à jour, plus ce temps est court. À la fin de sa mission, il laisse un point de situation écrit à l'équipe qui reste.</p>
+
+  <h2>Ce que fait ESE</h2>
+  <p>Nous intervenons en renfort à la journée comme régisseur général, stage manager ou directeur technique, au sein des équipes d'agences, de producteurs, de lieux et d'institutions, à Paris et partout en France. Décrivez la période, le lieu et le profil recherché : nous répondons sous 48 heures ouvrées.</p>
+</GuidePage>

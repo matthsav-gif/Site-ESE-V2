@@ -1,0 +1,46 @@
+---
+import GuidePage from "../../../components/v3/GuidePage.astro";
+const faq = [
+  ["How long can you bring in support for?", "From a few days to the full length of a load-in, show period and load-out. Support is matched to the phase where the existing team lacks hands or experience, not to a fixed package."],
+  ["Which profiles can you bring in as support?", "A production manager, a stage manager or a technical director, who join your team. Support can also cover a design office deliverable or a safety question, as a targeted assignment."],
+  ["Who manages the support on site?", "You do. The support works within your team, under your production or technical direction. They take on a clear scope, agreed before they arrive, and report to you."],
+];
+---
+<GuidePage
+  lang="en"
+  title="Event technical crew support by the day · ESE"
+  description="Bringing in a production manager, stage manager or technical director for a few days: when it helps, what to prepare, how they fit into your team."
+  kicker="Guide · Support"
+  h1="Technical support<br>by the day"
+  maj="2026-12-11"
+  answer="Technical support by the day means bringing a production manager, a stage manager or a technical director into an existing team for a few days. It helps during a workload peak, on an unfamiliar site, or when the team lacks a specific profile. For it to work from the first hour, the scope and documents are prepared before arrival."
+  faq={faq}
+  cta="Request support"
+  ctaHref="/en/contact?format=renfort"
+  related={[["The production manager", "/en/guides/regisseur-general-evenementiel"], ["The stage manager", "/en/guides/stage-manager-evenementiel"], ["The technical director", "/en/guides/directeur-technique-evenementiel"]]}
+>
+  <h2>When to bring in support</h2>
+  <ul>
+    <li>A workload peak: several events at once, or a load-in longer than planned.</li>
+    <li>A site the team does not know: stadium, open air, heritage venue, a hall never used before.</li>
+    <li>A missing profile: a stage manager for a timed stage, a production manager to run access.</li>
+    <li>An absence to cover over a known period.</li>
+  </ul>
+
+  <h2>Support, targeted assignment or full production</h2>
+  <p>Support adds a person to your team for a few days. A targeted assignment delivers a specific document: a calculation note, a safety report, a lighting plot, a layout plan. Full production hands over the whole technical side, from design to handing the venue back. The three combine: support can rely on a plan produced as a targeted assignment.</p>
+
+  <h2>What to prepare before they arrive</h2>
+  <ul>
+    <li>The scope: what the support is responsible for, and what stays with your team.</li>
+    <li>Up-to-date documents: layout plan, schedule, running order, contacts.</li>
+    <li>Access: pass, hours, parking, radio.</li>
+    <li>A single contact they report to.</li>
+  </ul>
+
+  <h2>The first hours on site</h2>
+  <p>Effective support starts with a site walk and a read-through of the documents with the designated contact, then takes on its scope. The more up to date the documents, the shorter this time. At the end of the assignment, they leave a written status update for the team that stays.</p>
+
+  <h2>What ESE does</h2>
+  <p>We provide day-by-day support as production manager, stage manager or technical director, within the teams of agencies, producers, venues and institutions, in Paris and across France. Describe the period, the venue and the profile you need: we reply within 48 working hours.</p>
+</GuidePage>
