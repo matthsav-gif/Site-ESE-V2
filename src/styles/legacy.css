@@ -1,5 +1,5 @@
 /* ==========================================================
-   Compatibilité : anciennes classes (SOCLE®, pages légales)
+   Compatibilité : anciennes classes (SOCLE, pages légales)
    restylées dans le langage V3.
    ========================================================== */
 .skip-link{position:absolute;left:-9999px;top:0;z-index:200;background:var(--blue);color:#fff;padding:12px 16px;font:500 12px/1 var(--mono)}
@@ -34,7 +34,7 @@
 .kcell *,.section .kcell p{color:var(--paper)}
 .section .kcell h3{font:inherit;font-weight:700;text-transform:none;margin:0}
 
-/* Bandeau contact SOCLE® */
+/* Bandeau contact SOCLE */
 .cband{background:var(--night);color:var(--paper);padding:88px 0}
 .cband__inner{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;align-items:end}
 .cband .eyebrow{display:block;font:500 12px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;margin-bottom:22px}
