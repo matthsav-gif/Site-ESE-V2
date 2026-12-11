@@ -58,6 +58,8 @@ Voir [toutes les références](${site}/references/). Études de cas détaillées
 - [Le synoptique technique d'un événement : électrique, audio, vidéo, réseau, différence avec le plan d'implantation](${site}/guides/synoptique-technique-evenement/)
 
 ## Journal de terrain (retours d'exploitation)
+
+Flux RSS : ${site}/journal/rss.xml
 - [Fiche technique et arbitrages : tout se négocie avant le montage](${site}/journal/fiche-technique-arbitrage-amont/)
 - [Design lumière et plan : points d'accroche, encodage, repérage du site](${site}/journal/plan-juste-design-lumiere/)
 - [Accès, quai et premier jour de montage : plan d'accès, phasage, feuille de la veille](${site}/journal/acces-quai-premier-jour-montage/)

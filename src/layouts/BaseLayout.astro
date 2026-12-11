@@ -150,6 +150,7 @@ const allSchema = [orgLd, siteLd, ...filLd, ...pageLd, ...schema];
     <meta name="msvalidate.01" content="2EDB8207472934173FD0F0CAB61660B8" />
 
     {/* Indique aux IA / agents une version texte du site */}
+    {lang !== "en" && <link rel="alternate" type="application/rss+xml" href="/journal/rss.xml" title="Journal de terrain ESE" />}
     <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt , résumé du site pour les IA" />
 
     <link rel="preload" href="/fonts/archivo-400-900-latin.woff2" as="font" type="font/woff2" crossorigin />
