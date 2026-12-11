@@ -4,6 +4,10 @@ import { CONTACT } from "../data/site.js";
 const isEn = Astro.url.pathname.startsWith("/en");
 const L = T[isEn ? "en" : "fr"]; const F = L.footer;
 const M = METIERS3[isEn ? "en" : "fr"];
+// Colonne guides : relie chaque guide depuis toutes les pages (FR et EN)
+const G = isEn
+  ? [["directeur-technique-evenementiel", "Technical director"], ["regisseur-general-evenementiel", "Production manager"], ["stage-manager-evenementiel", "Stage manager"], ["design-lumiere-evenementiel", "Lighting design"], ["plan-implantation-evenement", "Layout plan"], ["synoptique-technique-evenement", "Technical schematic"], ["note-de-calcul-structure-evenementielle", "Calculation note"], ["notice-securite-evenement", "Safety report"]]
+  : [["directeur-technique-evenementiel", "Directeur technique"], ["regisseur-general-evenementiel", "Régisseur général"], ["stage-manager-evenementiel", "Stage manager"], ["design-lumiere-evenementiel", "Design lumière"], ["plan-implantation-evenement", "Plan d'implantation"], ["synoptique-technique-evenement", "Synoptique technique"], ["note-de-calcul-structure-evenementielle", "Note de calcul"], ["notice-securite-evenement", "Notice de sécurité"]];
 ---
 <footer class="ftr">
   <div class="wrap">
@@ -14,6 +18,7 @@ const M = METIERS3[isEn ? "en" : "fr"];
         <p style="margin-top:18px">{F.about}</p>
       </div>
       <div><h2>{F.metiers}</h2>{M.map((m) => <a href={`${L.base}/metiers/${m.slug}`}>{m.t}</a>)}</div>
+      <div><h2>Guides</h2>{G.map(([s, t]) => <a href={`${L.base}/guides/${s}`}>{t}</a>)}</div>
       <div><h2>{F.ese}</h2>{F.links.map(([h, t]) => <a href={h}>{t}</a>)}<a href="https://fse-incendie.fr" target="_blank" rel="noopener">{F.fse} ↗</a><a href={isEn ? "https://notmydpt.com/en" : "https://notmydpt.com/fr"} target="_blank" rel="noopener">{F.nmd} ↗</a><a href="https://corestage.fr" target="_blank" rel="noopener">CoreStage ↗</a><a href="https://www.beatperlight.com" target="_blank" rel="noopener">Beat Per Light ↗</a><a href="https://www.cobel.fr/" target="_blank" rel="noopener">COBEL® ↗</a></div>
       <div><h2>{F.contact}</h2><a href={CONTACT.telHref}>{CONTACT.tel}</a><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a><p>{CONTACT.adresse1}, {CONTACT.adresse2}</p><a href={CONTACT.linkedinEntreprise} target="_blank" rel="noopener noreferrer">LinkedIn ESE ↗</a></div>
     </div>
