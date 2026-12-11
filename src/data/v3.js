@@ -293,7 +293,7 @@ export const SEO3 = {
     jul: { title: "JUL au Stade de France, scène centrale · Références ESE", description: "JUL au Stade de France les 15 et 16 mai 2026 : scène centrale de 29 m, quatre tours delay, vol de l'artiste, 100 000 spectateurs par soir. Direction technique par ESE." },
     mylene: { title: "Mylène Farmer, Nevermore au Stade de France · Références ESE", description: "Les trois dernières dates de la tournée Nevermore de Mylène Farmer au Stade de France, septembre et octobre 2024. Direction technique risk management par ESE." },
     asap: { title: "A$AP Rocky à l'Accor Arena : défilé AWGE et concert · ESE", description: "Défilé AWGE et concert d'A$AP Rocky à l'Accor Arena le 30 septembre 2026 : direction technique, régie générale, stage management et design lumière par ESE." },
-    fiche: { title: "JO / JOP Paris 2024 · Références ESE", description: "Cérémonies d'ouverture des Jeux Olympiques et Paralympiques de Paris 2024 : conformité, sécurité et prévention incendie par ESE, aux côtés de Paname 24." },
+    fiche: { title: "Cérémonies JO et JOP Paris 2024 · Références ESE", description: "Cérémonies d'ouverture des Jeux Olympiques et Paralympiques de Paris 2024 : conformité, sécurité et prévention incendie par ESE, aux côtés de Paname 24." },
   },
   en: {
     home: { title: "ESE · Event technical production · Paris", description: "Technical direction, engineering, lighting design, production management, stage management and safety expertise. Full mission or targeted support." },

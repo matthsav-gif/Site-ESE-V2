@@ -28,7 +28,7 @@ const GUIDE2 = en ? { "bureau-etudes": ["/en/guides/synoptique-technique-eveneme
 const GUIDE3 = route === "bureau-etudes" ? (en ? ["/en/guides/plan-implantation-evenement", "Guide: the event layout plan"] : ["/guides/plan-implantation-evenement", "Guide : le plan d'implantation d'un événement"]) : null;
 const guides = [GUIDE[route], GUIDE2[route], GUIDE3].filter(Boolean);
 const O = OFFRE[lang]; const FMT = ["renfort", "mission", "production", "annee"];
-const svc = { "@context": "https://schema.org", "@type": "Service", name: m.t, description: d.lead, provider: { "@id": "https://ese-techsolutions.com/#organization" }, areaServed: ["France", "International"] };
+const svc = { "@context": "https://schema.org", "@type": "Service", name: m.t, serviceType: m.t, url: `https://ese-techsolutions.com${b}/metiers/${route}/`, description: d.lead, provider: { "@id": "https://ese-techsolutions.com/#organization" }, areaServed: ["France", "International"] };
 ---
 <BaseLayout title={seo.title} description={seo.description} lang={lang} ogImage={m.img} schema={[svc]}>
   <Poster kick={m.kick} title={m.tl} sub={m.tag} img={m.img} v={m.v} alt="" top={[`${m.n} — ${tx.top}`, `${m.n} / ${m.of}`]} h1={true} cls="hl xl" tag={en ? "Anticipate<br>Coordinate<br>Deliver" : "Anticiper<br>Coordonner<br>Faire réussir"}>

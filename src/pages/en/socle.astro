@@ -2,10 +2,12 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ContactBanner from "../../components/ContactBanner.astro";
 import { CONTACT } from "../../data/site.en.js";
+const svc = { "@context": "https://schema.org", "@type": "Service", name: "SOCLE", serviceType: "Operational transformation of engineering offices and agencies on Vectorworks", description: "SOCLE is ESE's proprietary method for the operational transformation of engineering offices and agencies on the Vectorworks ecosystem.", provider: { "@id": "https://ese-techsolutions.com/#organization" }, areaServed: ["France", "International"] };
 ---
 <BaseLayout
   title="SOCLE, Vectorworks Operational Transformation, ESE"
   description="SOCLE is ESE's proprietary method for the operational transformation of engineering offices and agencies on the Vectorworks ecosystem."
+  schema={[svc]}
   lang="en">
 
   <section class="phero">
