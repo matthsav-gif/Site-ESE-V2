@@ -1,12 +1,13 @@
 # Feuille de route du site ESE
 
-Mise à jour : 4 décembre 2026. Site : https://ese-techsolutions.com
+Mise à jour : 11 décembre 2026. Site : https://ese-techsolutions.com
 
 ## État
 
-- 67 pages en ligne (FR et EN), plus la visite 3D du FDL sur une adresse non indexée.
+- 69 pages en ligne (FR et EN), plus la visite 3D du FDL sur une adresse non indexée.
 - Audit de novembre soldé : les 14 constats sont traités (`AUDIT-5.2.md`).
-- Google, relevé du 1er décembre : page 1 sur les quatre requêtes suivies (2e sur « direction technique événementielle Paris », 3e sur « régie générale événementielle Paris », 2e sur « notice de sécurité ERP événement Paris », 4e sur « stage manager événementiel Paris »).
+- Google, relevé du 11 décembre : page 1 sur les quatre requêtes suivies (2e direction technique, 3e régie générale, 2e notice de sécurité, 3e stage manager, contre 4e le 1er). Le guide synoptique est 1er sur sa requête un jour après sa mise en ligne. Détail dans `ese-journaux/visibilite-ia.md`.
+- Search Console (28 jours au 09/12) : 67 clics, 4 700 impressions, position moyenne 10,7 ; 58 pages indexées ; fils d'Ariane lus (8 valides, 0 erreur).
 - Automatismes en service : post Google hebdo, avis Google hebdo, guide mensuel, relevé mensuel, Journal de terrain le 1er et le 15.
 
 ## Fait
@@ -16,25 +17,29 @@ Mise à jour : 4 décembre 2026. Site : https://ese-techsolutions.com
 | 13/10 | Refonte « Du plan au terrain » |
 | 19/11 | Astro 7, polices hébergées sur le site, contrôle automatique à chaque déploiement, images allégées |
 | 26/11 | Titres et descriptions raccourcis, 12 photos noir et blanc refaites en style reportage, en-tête de sécurité CSP |
-| 04/12 | Fil d'Ariane structuré pour Google sur toutes les pages internes, alertes de longueur dans le contrôle (branche `session-2026-12-04`, à fusionner) |
+| 04/12 | Fil d'Ariane structuré pour Google sur toutes les pages internes, alertes de longueur dans le contrôle |
+| 10/12 | Guide « Le synoptique technique d'un événement » (FR + EN), par la tâche mensuelle v2 |
+| 11/12 | Liens internes avec barre finale (39 doublons d'adresse), maillage vers les guides et le Journal, données structurées des pages contact, à propos, index et articles, guide régisseur général renforcé (branche `session-2026-12-11`, à fusionner) |
 
 ## À faire sans décision
 
 | Priorité | Sujet | Effort |
 |---|---|---|
-| 1 | Vérifier le guide mensuel du 10/12 : première exécution de la tâche v2, qui écrit dans le dossier du site | 10 min |
-| 2 | Vérifier dans la Search Console que les fils d'Ariane sont lus (2 à 3 semaines après la mise en ligne) | 10 min |
+| 1 | Après fusion : vérifier que /contact renvoie en 308 vers /contact/ et que les redirections /corestage, /beat-per-light, /cobel tiennent | 10 min |
+| 2 | Search Console, mi-janvier : le motif « autre page avec canonique » doit baisser, demander la validation | 10 min |
 | 3 | Flux RSS du Journal de terrain, pour les lecteurs de flux et les IA | 1 h |
+| 4 | Pages anglaises « détectées, non indexées » (20) : les relier depuis l'accueil anglais si elles restent hors index en janvier | 30 min |
 
 ## En attente d'une décision
 
 | Sujet | Question | Ma recommandation |
 |---|---|---|
-| Relevé IA | Perplexity exige maintenant un compte : le relevé mensuel ne mesure plus les IA | Créer un compte Perplexity neutre dédié au relevé, ou basculer sur une IA consultable sans compte |
-| Visite 3D du FDL | Elle est hébergée sur le site ESE, sans CSP, avec des bibliothèques chargées depuis des sites externes | Si elle reste plus de quelques semaines, héberger les bibliothèques sur le site et lui appliquer la CSP, ou la déplacer sur le site du FDL |
-| Tirets longs | Les étiquettes du design (« 02 — Nos métiers », « ESE — Du plan au terrain ») gardent le tiret long de la maquette | Les remplacer par un point médian ou une barre si la règle « pas de tiret long » vaut aussi pour ces étiquettes |
-| Études de cas | 6 références sur 19 ont une fiche détaillée | Choisir les 2 ou 3 prochaines et fournir les faits (dates, jauges, périmètre ESE) |
-| Journal en anglais | Le Journal de terrain n'existe qu'en français | À traduire seulement si une clientèle anglophone est visée |
+| Relevé IA | Perplexity exige un compte : le relevé mensuel ne mesure plus les IA | Passer le relevé sur le Mode IA de Google en navigation privée, sans compte : il cite déjà ESE en premier sur la direction technique |
+| Visite 3D du FDL | Hébergée sur le site ESE, sans CSP, bibliothèques externes | La déplacer sur le site du FDL dès qu'il est prêt, sinon la laisser telle quelle (adresse non indexée) |
+| Tirets longs | Étiquettes du design (« 02 — Nos métiers ») avec tiret long | Garder : ce sont des étiquettes de maquette validée, pas du texte rédigé |
+| Études de cas | 6 références sur 19 ont une fiche détaillée | Choisir les deux références qui reviennent le plus en rendez-vous client, puis fournir dates, jauges et périmètre ESE |
+| Journal en anglais | Le Journal n'existe qu'en français | Ne pas traduire pour l'instant : 20 pages anglaises existantes restent hors index, les faire indexer d'abord |
+| Venue du Pape dans le guide régisseur général | La tâche du 10/12 la signale comme contraire à la consigne | La garder sur le site : la consigne vise les posts, la référence a sa propre fiche en ligne |
 
 ## Règles à ne pas perdre
 

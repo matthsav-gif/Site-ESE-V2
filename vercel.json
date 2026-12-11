@@ -1,5 +1,6 @@
 {
   "buildCommand": "npm run check",
+  "trailingSlash": true,
   "headers": [
     {
       "source": "/(.*)",
@@ -83,6 +84,21 @@
     },
     {
       "source": "/cobel",
+      "destination": "https://www.cobel.fr/",
+      "permanent": false
+    },
+    {
+      "source": "/corestage/",
+      "destination": "https://corestage.fr",
+      "permanent": false
+    },
+    {
+      "source": "/beat-per-light/",
+      "destination": "https://www.beatperlight.com",
+      "permanent": false
+    },
+    {
+      "source": "/cobel/",
       "destination": "https://www.cobel.fr/",
       "permanent": false
     }

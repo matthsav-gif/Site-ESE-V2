@@ -10,8 +10,10 @@ const G = [
   ["stage-manager-evenementiel", "Le stage manager événementiel", "Conduites, entrées, changements, timing : son rôle pendant le show."],
   ["synoptique-technique-evenement", "Le synoptique technique d'un événement", "Électrique, audio, vidéo, réseau : ce qu'il montre, à quoi il sert, quand le faire."],
 ];
+// Liste structurée des guides pour Google et les IA
+const liste = { "@context": "https://schema.org", "@type": "ItemList", itemListElement: G.map(([s, t], i) => ({ "@type": "ListItem", position: i + 1, name: t, url: `https://ese-techsolutions.com/guides/${s}/` })) };
 ---
-<BaseLayout title="Guides pratiques de la production technique événementielle · ESE" description="Guides courts et sourcés : directeur technique, régisseur général, stage manager, design lumière, note de calcul de structure, notice de sécurité." lang="fr">
+<BaseLayout title="Guides pratiques de la production technique événementielle · ESE" description="Guides courts et sourcés : directeur technique, régisseur général, stage manager, design lumière, note de calcul, notice de sécurité, synoptique technique." lang="fr" schema={[liste]}>
   <section class="poster"><div class="wrap" style="display:block">
     <p class="kick">Guides ESE</p>
     <h1 class="hl lg" style="margin-top:30px" set:html={dt("Les réponses<br>avant le devis")} />
