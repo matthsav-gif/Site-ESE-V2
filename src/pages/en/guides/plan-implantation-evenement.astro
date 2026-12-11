@@ -1,0 +1,55 @@
+---
+import GuidePage from "../../../components/v3/GuidePage.astro";
+const faq = [
+  ["What is the difference between a layout plan and a schematic?", "The layout plan shows where things sit in the space: stage, control positions, structures, screens, circulation. The schematic shows how the equipment is connected. The first is read on the venue's base plan, the second is read as a diagram. They complement each other."],
+  ["Who asks for a layout plan?", "The venue, to know what is being installed; suppliers, to prepare their equipment and load-in; production management, to organise access and the schedule; and often the inspection body or the safety commission, who want to see the set-up before the event."],
+  ["Can you order just a layout plan?", "Yes. It is a common targeted assignment for our design office: a plan for a commission, a venue or a supplier, without taking on the full technical direction of the event."],
+];
+---
+<GuidePage
+  lang="en"
+  title="Event layout plan: what it shows and who uses it · ESE"
+  description="What an event layout plan shows, who uses it, when to draw it and what to provide: base plan, set-up, dimensions, revisions."
+  kicker="Guide · Design office"
+  h1="The event<br>layout plan"
+  maj="2026-12-11"
+  answer="The layout plan is the scale drawing of everything installed at an event venue: stage, structures, control positions, screens, furniture, technical areas and circulation. It is the common reference for the venue, suppliers and production management, and is often requested by the inspection body or the safety commission. ESE draws it in Vectorworks."
+  faq={faq}
+  cta="Request a layout plan"
+  ctaHref="/en/contact?type=bureau-etudes"
+  related={[["The technical schematic", "/en/guides/synoptique-technique-evenement"], ["The calculation note for a structure", "/en/guides/note-de-calcul-structure-evenementielle"], ["Our design office", "/en/metiers/bureau-etudes"]]}
+>
+  <h2>What a layout plan shows</h2>
+  <p>The layout plan answers the question "where?". On the venue's base plan, it places every element of the set-up to scale, and the space between them:</p>
+  <ul>
+    <li>the stage, risers, structures and rigging points;</li>
+    <li>sound, lighting and video control positions, screens and towers;</li>
+    <li>technical areas, power, dressing rooms and storage;</li>
+    <li>the audience, furniture, circulation and access routes.</li>
+  </ul>
+
+  <h2>What it is for</h2>
+  <ul>
+    <li>Checking that the project fits the venue before renting or building anything.</li>
+    <li>Giving every supplier the same basis to prepare their equipment and load-in.</li>
+    <li>Organising access, deliveries and the load-in order with production management.</li>
+    <li>Presenting the set-up to the venue, the inspection body or the commission.</li>
+  </ul>
+
+  <h2>When to draw it</h2>
+  <p>A first layout is drawn at the feasibility stage, to confirm the project fits. It is refined as decisions are made, then frozen before suppliers prepare their equipment. Each version carries a date and a revision index: on site, everyone must work from the same one.</p>
+
+  <h2>What to provide</h2>
+  <ul>
+    <li>The venue plan, ideally as a DWG or Vectorworks file, otherwise a dimensioned PDF.</li>
+    <li>Technical riders from artists, speakers and suppliers.</li>
+    <li>The target capacity and type of audience, seated or standing.</li>
+    <li>Known venue constraints: floor loads, rigging points, access, hours.</li>
+  </ul>
+
+  <h2>What we draw it with</h2>
+  <p>We draw layout plans in Vectorworks, in the same environment as rigging plans, ConnectCAD schematics and 3D modelling. Plan, diagram and 3D stay consistent from one document to the next.</p>
+
+  <h2>What ESE does</h2>
+  <p>Our design office produces layout plans as a targeted assignment, for a venue, a supplier or a commission, or as part of full technical direction. On site, our production management then keeps that plan in place through load-in and operation, in Paris and across France.</p>
+</GuidePage>

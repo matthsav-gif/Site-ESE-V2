@@ -1,0 +1,54 @@
+---
+import GuidePage from "../../components/v3/GuidePage.astro";
+const faq = [
+  ["Quelle différence entre un plan d'implantation et un synoptique ?", "Le plan d'implantation dit où sont les choses dans l'espace : scène, régies, structures, écrans, circulations. Le synoptique dit comment les équipements sont reliés entre eux. Le premier se lit sur un fond de plan du lieu, le second se lit comme un schéma. Les deux se complètent."],
+  ["Qui demande un plan d'implantation ?", "Le lieu, pour savoir ce qui s'installe chez lui ; les prestataires, pour préparer leur matériel et leur montage ; la régie générale, pour organiser les accès et le planning ; et souvent le bureau de contrôle ou la commission, qui veulent voir le dispositif avant l'événement."],
+  ["Peut-on commander seulement un plan d'implantation ?", "Oui. C'est une mission ciblée courante pour notre bureau d'études : un plan pour une commission, pour un lieu ou pour un prestataire, sans prendre toute la direction technique de l'événement."],
+];
+---
+<GuidePage
+  title="Plan d'implantation d'un événement : contenu et usage · ESE"
+  description="Ce que montre le plan d'implantation d'un événement, qui s'en sert, quand le faire et ce qu'il faut fournir : fond de plan, dispositif, cotes, versions."
+  kicker="Guide · Bureau d'études"
+  h1="Le plan d'implantation<br>d'un événement"
+  maj="2026-12-11"
+  answer="Le plan d'implantation est le dessin à l'échelle de tout ce qui s'installe sur le lieu d'un événement : scène, structures, régies, écrans, mobilier, zones techniques et circulations. Il sert de référence commune au lieu, aux prestataires et à la régie, et il est souvent demandé par le bureau de contrôle ou la commission. ESE le dessine sous Vectorworks."
+  faq={faq}
+  cta="Demander un plan d'implantation"
+  ctaHref="/contact?type=bureau-etudes"
+  related={[["Le synoptique technique", "/guides/synoptique-technique-evenement"], ["La note de calcul de structure", "/guides/note-de-calcul-structure-evenementielle"], ["Journal : la fiche technique, arbitrer en amont", "/journal/fiche-technique-arbitrage-amont"], ["Notre bureau d'études", "/metiers/bureau-etudes"]]}
+>
+  <h2>Ce que montre un plan d'implantation</h2>
+  <p>Le plan d'implantation répond à la question « où ? ». Sur le fond de plan du lieu, il place à l'échelle chaque élément du dispositif et les espaces qui les séparent :</p>
+  <ul>
+    <li>la scène, les praticables, les structures et les points d'accroche ;</li>
+    <li>les régies son, lumière et vidéo, les écrans et les tours ;</li>
+    <li>les zones techniques, l'énergie, les loges et le stockage ;</li>
+    <li>le public, le mobilier, les circulations et les accès.</li>
+  </ul>
+
+  <h2>À quoi il sert</h2>
+  <ul>
+    <li>Vérifier que le projet tient dans le lieu, avant de louer ou de fabriquer quoi que ce soit.</li>
+    <li>Donner à chaque prestataire la même base pour préparer son matériel et son montage.</li>
+    <li>Organiser les accès, les livraisons et l'ordre de montage avec la régie générale.</li>
+    <li>Présenter le dispositif au lieu, au bureau de contrôle ou à la commission.</li>
+  </ul>
+
+  <h2>Quand le faire</h2>
+  <p>Une première implantation se dessine dès l'étude de faisabilité, pour valider que le projet rentre. Elle se précise ensuite au fil des arbitrages, puis se fige avant la préparation du matériel. Chaque version porte une date et un indice : sur le terrain, tout le monde doit travailler sur la même.</p>
+
+  <h2>Ce qu'il faut fournir</h2>
+  <ul>
+    <li>Le plan du lieu, idéalement en fichier DWG ou Vectorworks, sinon en PDF coté.</li>
+    <li>Les fiches techniques des artistes, des intervenants et des prestataires.</li>
+    <li>La jauge visée et le type de public, assis ou debout.</li>
+    <li>Les contraintes connues du lieu : charges au sol, points d'accroche, accès, horaires.</li>
+  </ul>
+
+  <h2>Avec quoi le faire</h2>
+  <p>Nous dessinons les plans d'implantation sous Vectorworks, dans le même environnement que les plans de rigging, les synoptiques sous ConnectCAD et la modélisation 3D. Le plan, le schéma et la 3D restent ainsi cohérents d'un document à l'autre.</p>
+
+  <h2>Ce que fait ESE</h2>
+  <p>Notre bureau d'études produit les plans d'implantation en mission ciblée, pour un lieu, un prestataire ou une commission, ou au sein d'une direction technique complète. Sur le terrain, notre régie fait ensuite tenir ce plan pendant le montage et l'exploitation, à Paris et partout en France.</p>
+</GuidePage>

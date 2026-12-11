@@ -4,7 +4,7 @@ Mise à jour : 11 décembre 2026. Site : https://ese-techsolutions.com
 
 ## État
 
-- 69 pages en ligne (FR et EN), plus la visite 3D du FDL sur une adresse non indexée.
+- 71 pages en ligne après la PR roadmap-2026-12-11b (FR et EN), plus la visite 3D du FDL sur une adresse non indexée.
 - Audit de novembre soldé : les 14 constats sont traités (`AUDIT-5.2.md`).
 - Google, relevé du 11 décembre : page 1 sur les quatre requêtes suivies (2e direction technique, 3e régie générale, 2e notice de sécurité, 3e stage manager, contre 4e le 1er). Le guide synoptique est 1er sur sa requête un jour après sa mise en ligne. Détail dans `ese-journaux/visibilite-ia.md`.
 - Search Console (28 jours au 09/12) : 67 clics, 4 700 impressions, position moyenne 10,7 ; 58 pages indexées ; fils d'Ariane lus (8 valides, 0 erreur).
@@ -19,16 +19,18 @@ Mise à jour : 11 décembre 2026. Site : https://ese-techsolutions.com
 | 26/11 | Titres et descriptions raccourcis, 12 photos noir et blanc refaites en style reportage, en-tête de sécurité CSP |
 | 04/12 | Fil d'Ariane structuré pour Google sur toutes les pages internes, alertes de longueur dans le contrôle |
 | 10/12 | Guide « Le synoptique technique d'un événement » (FR + EN), par la tâche mensuelle v2 |
-| 11/12 | Liens internes avec barre finale (39 doublons d'adresse), maillage vers les guides et le Journal, données structurées des pages contact, à propos, index et articles, guide régisseur général renforcé (branche `session-2026-12-11`, à fusionner) |
+| 11/12 | Liens internes avec barre finale (39 doublons d'adresse), maillage vers les guides et le Journal, données structurées des pages contact, à propos, index et articles, guide régisseur général renforcé (PR 8, en ligne le 11/12, redirections 308 contrôlées en production) |
+| 11/12 | Guide « Le plan d'implantation d'un événement » (FR + EN), guide stage manager renforcé (conduite, show, différence avec le régisseur plateau), colonne Guides dans le pied de page : chaque guide FR et EN relié depuis toutes les pages (branche `roadmap-2026-12-11b`, à fusionner) |
 
 ## À faire sans décision
 
 | Priorité | Sujet | Effort |
 |---|---|---|
-| 1 | Après fusion : vérifier que /contact renvoie en 308 vers /contact/ et que les redirections /corestage, /beat-per-light, /cobel tiennent | 10 min |
+| 1 | Après fusion de `roadmap-2026-12-11b` : signaler les deux nouveaux guides à IndexNow et demander leur indexation dans Search Console | 10 min |
 | 2 | Search Console, mi-janvier : le motif « autre page avec canonique » doit baisser, demander la validation | 10 min |
 | 3 | Flux RSS du Journal de terrain, pour les lecteurs de flux et les IA | 1 h |
-| 4 | Pages anglaises « détectées, non indexées » (20) : les relier depuis l'accueil anglais si elles restent hors index en janvier | 30 min |
+| 4 | Pages anglaises « détectées, non indexées » (20) : les guides EN sont désormais reliés depuis toutes les pages anglaises ; en janvier, relever celles qui restent hors index et leur ajouter du contenu propre | 30 min |
+| 5 | Prochains guides, dans l'ordre : renfort technique à la journée, budget technique d'un événement, événement en plein air (la tâche mensuelle les reprend) | 1 h chacun |
 
 ## En attente d'une décision
 
