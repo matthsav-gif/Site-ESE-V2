@@ -1,5 +1,6 @@
 {
   "buildCommand": "npm run check",
+  "trailingSlash": true,
   "headers": [
     {
       "source": "/(.*)",

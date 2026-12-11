@@ -111,7 +111,21 @@ const filLd = segs.length && !frPath.startsWith("/404") && segs.length <= 2 ? [{
   itemListElement: fil.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.name, item: x.item })),
 }] : [];
 
-const allSchema = [orgLd, siteLd, ...filLd, ...schema];
+// Type de page pour les pages sans données propres : contact, à propos, index de rubrique.
+const typePage = frPath === "/contact" ? "ContactPage" : frPath === "/qui-sommes-nous" ? "AboutPage" : segs.length === 1 && RUBRIQUES.fr[segs[0]] ? "CollectionPage" : null;
+const pageLd = typePage ? [{
+  "@context": "https://schema.org",
+  "@type": typePage,
+  "@id": `${canonical}#webpage`,
+  url: canonical,
+  name: title,
+  description,
+  inLanguage: lang === "en" ? "en-GB" : "fr-FR",
+  isPartOf: { "@id": `${site}/#website` },
+  about: { "@id": `${site}/#organization` },
+}] : [];
+
+const allSchema = [orgLd, siteLd, ...filLd, ...pageLd, ...schema];
 ---
 <!DOCTYPE html>
 <html lang={lang}>

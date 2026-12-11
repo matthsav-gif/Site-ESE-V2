@@ -13,8 +13,10 @@ const A = [
   ["logistique-staff-evenementiel", "La logistique staff, le métier invisible", "Octobre 2026", "Plannings, accès, badges, relèves, repas : le poste qu'on ne voit jamais sur les photos."],
   ["retour-experience-fin-de-projet", "Après le show : le retour d'expérience", "Octobre 2026", "Après A$AP Rocky à l'Accor Arena : une heure pour ranger l'expérience avant de l'oublier."],
 ];
+// Liste structurée des articles pour Google et les IA
+const liste = { "@context": "https://schema.org", "@type": "ItemList", itemListElement: A.map(([s, t], i) => ({ "@type": "ListItem", position: i + 1, name: t, url: `https://ese-techsolutions.com/journal/${s}/` })) };
 ---
-<BaseLayout title="Journal de terrain · ESE" description="Retours d'exploitation d'ESE sur la production technique événementielle : météo, coordination, régie, sécurité. Ce qu'on a vu sur le terrain et ce qu'on en retient." lang="fr">
+<BaseLayout title="Journal de terrain · ESE" description="Retours d'exploitation d'ESE sur la production technique événementielle : météo, coordination, régie, sécurité. Ce qu'on a vu sur le terrain et ce qu'on en retient." lang="fr" schema={[liste]}>
   <section class="poster"><div class="wrap" style="display:block">
     <p class="kick">Journal de terrain</p>
     <h1 class="hl lg" style="margin-top:30px" set:html={dt("Ce que le terrain<br>nous apprend")} />

@@ -43,6 +43,9 @@ for (const f of pages) {
     const a = m[1];
     if (a.startsWith("//") || a.startsWith("/_vercel/")) continue; // /_vercel : servi par Vercel, absent du build
     if (!existe(a)) erreurs.push(`${url} : lien cassé vers ${a}`);
+    // Lien vers une page sans barre finale : doublon d'adresse pour Google (la canonical en a une)
+    const p = a.split("#")[0].split("?")[0];
+    if (m[0].startsWith("href") && p !== "/" && !p.endsWith("/") && !path.extname(p) && files.has(p + "/index.html")) alertes.push(`${url} : lien sans barre finale vers ${p}`);
   }
   if (csp && !horsCsp(f)) for (const m of s.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)) {
     const src = m[1].match(/src="([^"]*)"/)?.[1];
