@@ -1,7 +1,22 @@
 import { CONTACT } from "../data/site.js";
 import { METIERS3, METIER_V3, REFS3, OFFRE, APPROCHE, FAQ3, IMPACT, FICHES } from "../data/v3.js";
 
+import fs from "node:fs";
+import path from "node:path";
+
 const site = "https://ese-techsolutions.com";
+
+// Guides et Journal : titre, réponse « En bref » et FAQ, lus dans les fichiers des pages
+// (les tâches automatiques y ajoutent des pages : rien à maintenir ici).
+const lirePages = (dossier, prefixe) => {
+  const rep = path.join(process.cwd(), "src/pages", dossier);
+  return fs.readdirSync(rep).filter((f) => f.endsWith(".astro") && f !== "index.astro").sort().map((f) => {
+    const s = fs.readFileSync(path.join(rep, f), "utf8");
+    const attr = (n) => ((s.match(new RegExp(`\\b${n}="([^"]*)"`)) || [])[1] || "").replace(/<br>/g, " ");
+    const faq = [...s.matchAll(/^\s*\["((?:[^"\\]|\\.)*\?)", "((?:[^"\\]|\\.)*)"\],?$/gm)].map(([, q, a]) => `### ${q}\n\n${a}`);
+    return `## ${attr("h1")}\n\nAdresse : ${site}${prefixe}${f.replace(".astro", "")}/\n\n${attr("answer")}\n\n${faq.join("\n\n")}`;
+  }).join("\n\n");
+};
 const strip = (s) => String(s).replace(/<br>/g, " ").replace(/&nbsp;/g, " ");
 
 function metier(m) {
@@ -60,6 +75,14 @@ SOCLE est la méthode propriétaire d'ESE de transformation opérationnelle des 
 # À propos
 
 ESE est portée par son fondateur, Matthieu Savatier : plus de quinze ans de production technique événementielle, des cérémonies des Jeux Olympiques et Paralympiques de Paris 2024 aux tournées en stade et aux concerts internationaux. Qualifications : AP2 ENSOSP (prévention incendie et de panique pour les ERP et IGH), Vectorworks, Braceworks et MVR, Team France Vectorworks. ESE s'appuie sur une équipe de spécialistes mobilisée selon les projets : régisseurs, directeurs techniques, ingénieurs structure et préventionnistes. Les notes de calcul sont signées par un ingénieur structure partenaire.
+
+# Guides pratiques
+
+${lirePages("guides", "/guides/")}
+
+# Journal de terrain
+
+${lirePages("journal", "/journal/")}
 
 # Questions fréquentes
 

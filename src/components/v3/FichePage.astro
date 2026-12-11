@@ -11,9 +11,11 @@ const en = lang === "en"; const b = T[lang].base;
 const F = FICHES[slug]; const x = F[lang]; const S = SEO3[lang][F.seo];
 const list = REFS3[lang].filter((r) => r.slug);
 const idx = list.findIndex((r) => r.slug === slug); const nxt = list[(idx + 1) % list.length];
+// Étude de cas structurée pour Google et les IA (faits de la fiche uniquement)
+const etude = { "@context": "https://schema.org", "@type": "CreativeWork", name: x.h1.replace(/<br>/g, " "), description: S.description, image: `https://ese-techsolutions.com${F.img}`, inLanguage: en ? "en" : "fr", creator: { "@id": "https://ese-techsolutions.com/#organization" }, isPartOf: { "@id": "https://ese-techsolutions.com/#website" } };
 const count = `${String(idx + 1).padStart(2, "0")} / ${String(REFS3[lang].length).padStart(2, "0")}`;
 ---
-<BaseLayout title={S.title} description={S.description} lang={lang} ogImage={F.img}>
+<BaseLayout title={S.title} description={S.description} lang={lang} ogImage={F.img} schema={[etude]}>
   <section class="fhero">
     <div class="bg"><img src={F.img} alt={x.alt} fetchpriority="high" /></div>
     <div class="blue"></div>

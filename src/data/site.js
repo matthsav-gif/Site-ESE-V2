@@ -272,7 +272,7 @@ export const SEO = {
     description: "Notre approche en cinq temps : concevoir, préparer, coordonner, exploiter, restituer. ESE est éditeur de SOCLE et partenaire de COBEL® Développeur de culture.",
   },
   qui: {
-    title: "Matthieu Savatier, fondateur d'ESE · Event & Safety Engineering",
+    title: "Matthieu Savatier, fondateur d'ESE · Production technique",
     description: "ESE est portée par son fondateur Matthieu Savatier : plus de quinze ans de production technique événementielle, qualification AP2 ENSOSP.",
   },
   contact: {

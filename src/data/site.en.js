@@ -252,11 +252,11 @@ export const SEO = {
     description: "Engineering firm for event technical production. Technical direction, production management, ERP safety expertise. Based in Paris.",
   },
   "direction-technique": {
-    title: "Event Technical Direction · ESE",
+    title: "Event technical director in Paris and France · ESE",
     description: "Technical direction for event, live and scenography productions. Technical specs, Vectorworks design, rigging calculations, on-site management.",
   },
   "regie-generale": {
-    title: "Event production management · ESE",
+    title: "Event production manager in Paris and France · ESE",
     description: "Production management: on-site operational coordination, load-in and strike scheduling, crew and supplier management. Events, live, festivals, tours.",
   },
   "expertise-securite": {
