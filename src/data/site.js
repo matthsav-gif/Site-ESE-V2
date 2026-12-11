@@ -8,7 +8,7 @@ export const CONTACT = {
   adresse2: "75001 Paris",
   linkedinEntreprise: "https://www.linkedin.com/company/event-safety-engineering/",
   linkedinMatthieu: "https://www.linkedin.com/in/matthieu-savatier/",
-  socle: "https://socle.example", // ⚠ URL site SOCLE® dédié à confirmer
+  socle: "https://socle.example", // ⚠ URL site SOCLE dédié à confirmer
   cobel: "https://www.cobel.fr/",
   // Endpoint d'envoi du formulaire (Formspree / Resend / backend).
   // Laisser vide = mode démo (validation + message de confirmation sans envoi réel).
@@ -240,8 +240,8 @@ export const FAQ = [
     a: "Oui. ESE est basée à Paris mais intervient partout en France et à l'international, selon les projets : tournées, festivals, sommets institutionnels.",
   },
   {
-    q: "Qu'est-ce que SOCLE® ?",
-    a: "SOCLE® est la méthode propriétaire d'ESE (marque déposée à l'INPI) pour structurer la production technique des bureaux d'études et agences sur l'écosystème Vectorworks. Elle s'adresse aux organisations qui veulent passer d'un outil installé à un véritable système de production.",
+    q: "Qu'est-ce que SOCLE ?",
+    a: "SOCLE est la méthode propriétaire d'ESE pour structurer la production technique des bureaux d'études et agences sur l'écosystème Vectorworks. Elle s'adresse aux organisations qui veulent passer d'un outil installé à un véritable système de production.",
   },
 ];
 
@@ -268,8 +268,8 @@ export const SEO = {
     description: "Productions ESE : cérémonies JO/JOP Paris 2024, tournées en stade, défilés de luxe, sommets institutionnels, shows internationaux, à Paris, en France et à l'étranger.",
   },
   methodes: {
-    title: "Approche & méthodes · SOCLE® · COBEL® · ESE",
-    description: "Notre approche en cinq temps : concevoir, préparer, coordonner, exploiter, restituer. ESE est éditeur de SOCLE® et partenaire de COBEL® Développeur de culture.",
+    title: "Approche & méthodes · SOCLE · COBEL® · ESE",
+    description: "Notre approche en cinq temps : concevoir, préparer, coordonner, exploiter, restituer. ESE est éditeur de SOCLE et partenaire de COBEL® Développeur de culture.",
   },
   qui: {
     title: "Matthieu Savatier, fondateur d'ESE · Event & Safety Engineering",
