@@ -1,0 +1,50 @@
+---
+import GuidePage from "../../components/v3/GuidePage.astro";
+const faq = [
+  ["Quels sont les principaux postes d'un budget technique ?", "Les structures et la scène, le son, la lumière, la vidéo, l'énergie, l'accroche, les liaisons et la radio, puis le personnel technique, le transport, les études et documents, la sécurité et une réserve pour les aléas. Le poids de chaque poste dépend du lieu et du format."],
+  ["Comment comparer les devis des prestataires ?", "En les consultant sur le même cahier des charges, avec les mêmes plans et le même planning. Des devis établis sur des bases différentes ne se comparent pas : l'un inclut le montage de nuit, l'autre non ; l'un chiffre le transport, l'autre le laisse de côté."],
+  ["Qui tient le budget technique ?", "La direction technique, en lien avec la production. Elle le construit à partir du cahier des charges, consulte les prestataires, arbitre entre les options et suit les écarts jusqu'à la fin de l'exploitation."],
+];
+---
+<GuidePage
+  title="Budget technique d'un événement : les postes · ESE"
+  description="Les postes du budget technique d'un événement (structures, son, lumière, vidéo, énergie, personnel, études, sécurité, aléas), comment le construire et le suivre."
+  kicker="Guide · Direction technique"
+  h1="Le budget technique<br>d'un événement"
+  maj="2026-12-12"
+  answer="Le budget technique d'un événement regroupe tout ce qu'il faut pour monter, exploiter et démonter le dispositif : structures, son, lumière, vidéo, énergie, accroche, personnel technique, transport, études et documents, sécurité, plus une réserve pour les aléas. Il se construit à partir d'un cahier des charges, se compare sur des devis établis sur les mêmes bases et se suit jusqu'au démontage."
+  faq={faq}
+  cta="Parler de votre budget technique"
+  ctaHref="/contact?type=direction-technique"
+  related={[["Le directeur technique", "/guides/directeur-technique-evenementiel"], ["Le plan d'implantation", "/guides/plan-implantation-evenement"], ["Journal : la fiche technique, arbitrer en amont", "/journal/fiche-technique-arbitrage-amont"], ["Notre direction technique", "/metiers/direction-technique"]]}
+>
+  <h2>Les postes d'un budget technique</h2>
+  <ul>
+    <li><strong>Structures et scène</strong> : scène, praticables, ponts, tours, gradins, tentes et chapiteaux.</li>
+    <li><strong>Son, lumière, vidéo</strong> : matériel de diffusion, projecteurs, écrans, régies et consoles.</li>
+    <li><strong>Énergie</strong> : groupes électrogènes ou raccordement, armoires, distribution et carburant.</li>
+    <li><strong>Accroche et liaisons</strong> : moteurs, élingues, câblage, réseau, intercom et radios.</li>
+    <li><strong>Personnel technique</strong> : régie, techniciens, monteurs, sur toute la durée du montage, de l'exploitation et du démontage.</li>
+    <li><strong>Transport et logistique</strong> : camions, manutention, stockage, accès au site.</li>
+    <li><strong>Études et documents</strong> : plans, synoptiques, notes de calcul, dossiers pour le lieu et les autorités.</li>
+    <li><strong>Sécurité</strong> : dispositif et documents de sécurité propres à l'événement.</li>
+    <li><strong>Aléas</strong> : une réserve pour ce qui change entre le premier devis et le jour J.</li>
+  </ul>
+
+  <h2>Le construire</h2>
+  <p>Un budget technique solide part d'un cahier des charges : l'intention, le lieu, la jauge, le planning et les contraintes connues. Sur cette base, les prestataires sont consultés avec les mêmes plans et le même planning, pour que leurs devis soient comparables. Les écarts entre devis se lisent alors poste par poste, et les arbitrages se font en connaissance de cause.</p>
+
+  <h2>Ce qui fait déraper un budget</h2>
+  <ul>
+    <li>Un lieu mal connu : accès, charges au sol ou énergie découverts tard.</li>
+    <li>Un planning qui se resserre : montage de nuit, équipes doublées.</li>
+    <li>Des devis établis sur des bases différentes, comparés comme s'ils étaient équivalents.</li>
+    <li>Des changements de dernière minute non reportés dans les plans et les devis.</li>
+  </ul>
+
+  <h2>Le suivre</h2>
+  <p>Le budget ne s'arrête pas à la signature des devis. Chaque changement de plan, de matériel ou de planning doit être chiffré et validé avant d'être lancé. À la fin de l'exploitation, le bilan des écarts nourrit le budget de l'édition suivante.</p>
+
+  <h2>Ce que fait ESE</h2>
+  <p>Notre direction technique construit le budget technique à partir du cahier des charges, consulte et choisit les prestataires, arbitre entre les options et suit les écarts jusqu'au démontage, à Paris et partout en France.</p>
+</GuidePage>

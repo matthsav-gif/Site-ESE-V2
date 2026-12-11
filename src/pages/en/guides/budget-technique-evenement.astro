@@ -1,0 +1,51 @@
+---
+import GuidePage from "../../../components/v3/GuidePage.astro";
+const faq = [
+  ["What are the main lines of a technical budget?", "Structures and staging, sound, lighting, video, power, rigging, links and radio, then technical crew, transport, studies and documents, safety, and a contingency reserve. The weight of each line depends on the venue and the format."],
+  ["How do you compare supplier quotes?", "By sending every supplier the same specification, with the same plans and the same schedule. Quotes built on different bases cannot be compared: one includes a night load-in and the other does not; one prices transport and the other leaves it out."],
+  ["Who owns the technical budget?", "The technical director, working with production. They build it from the specification, consult suppliers, decide between options and track variances until the end of the show period."],
+];
+---
+<GuidePage
+  lang="en"
+  title="Event technical budget: the cost lines · ESE"
+  description="The lines of an event technical budget (structures, sound, lighting, video, power, crew, studies, safety, contingency), how to build it and how to track it."
+  kicker="Guide · Technical direction"
+  h1="The event<br>technical budget"
+  maj="2026-12-12"
+  answer="An event technical budget covers everything needed to build, run and strike the set-up: structures, sound, lighting, video, power, rigging, technical crew, transport, studies and documents, safety, plus a contingency reserve. It is built from a specification, compared on quotes made on the same basis, and tracked until load-out."
+  faq={faq}
+  cta="Discuss your technical budget"
+  ctaHref="/en/contact?type=direction-technique"
+  related={[["The technical director", "/en/guides/directeur-technique-evenementiel"], ["The layout plan", "/en/guides/plan-implantation-evenement"], ["Our technical direction", "/en/metiers/direction-technique"]]}
+>
+  <h2>The lines of a technical budget</h2>
+  <ul>
+    <li><strong>Structures and staging</strong>: stage, risers, trusses, towers, grandstands, tents and marquees.</li>
+    <li><strong>Sound, lighting, video</strong>: PA, fixtures, screens, control positions and consoles.</li>
+    <li><strong>Power</strong>: generators or grid connection, distribution boards and fuel.</li>
+    <li><strong>Rigging and links</strong>: motors, slings, cabling, network, intercom and radios.</li>
+    <li><strong>Technical crew</strong>: production, technicians, riggers and stagehands across load-in, show and load-out.</li>
+    <li><strong>Transport and logistics</strong>: trucks, handling, storage, site access.</li>
+    <li><strong>Studies and documents</strong>: plans, schematics, calculation notes, files for the venue and the authorities.</li>
+    <li><strong>Safety</strong>: the event's own safety set-up and documents.</li>
+    <li><strong>Contingency</strong>: a reserve for what changes between the first quote and the day.</li>
+  </ul>
+
+  <h2>Building it</h2>
+  <p>A solid technical budget starts from a specification: intent, venue, capacity, schedule and known constraints. On that basis, suppliers are consulted with the same plans and schedule, so their quotes can be compared. Differences are then read line by line, and decisions are made with full knowledge.</p>
+
+  <h2>What makes a budget drift</h2>
+  <ul>
+    <li>A venue known too late: access, floor loads or power discovered at the last minute.</li>
+    <li>A schedule that tightens: night load-in, doubled crews.</li>
+    <li>Quotes built on different bases, compared as if they were equal.</li>
+    <li>Late changes not carried into the plans and quotes.</li>
+  </ul>
+
+  <h2>Tracking it</h2>
+  <p>The budget does not stop when quotes are signed. Every change of plan, equipment or schedule is priced and approved before it goes ahead. After the show, the variance review feeds the budget for the next edition.</p>
+
+  <h2>What ESE does</h2>
+  <p>Our technical direction builds the technical budget from the specification, consults and selects suppliers, decides between options and tracks variances until load-out, in Paris and across France.</p>
+</GuidePage>
