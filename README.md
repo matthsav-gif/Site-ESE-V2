@@ -53,7 +53,7 @@ La CSP de `vercel.json` autorise chaque script écrit dans une page par son empr
 
 ## Automatismes
 
-Quatre tâches planifiées font vivre le site (post Google du lundi, avis Google du mardi, guide du 10, relevé de visibilité du 1er) et une cinquième publie le Journal de terrain le 1er et le 15. Leurs journaux sont dans `~/Documents/Claude/ese-journaux/`.
+Quatre tâches planifiées font vivre le site (post Google du lundi, avis Google du mardi, guide du 10, relevé de visibilité du 1er) et une cinquième publie le Journal de terrain le 1er et le 15. Leurs journaux sont dans la Dropbox, `11. SITE WEB V2 2026/12_JOURNAUX_TACHES` (raccourci `~/Documents/Claude/ese-journaux/`). État complet du projet : `11. SITE WEB V2 2026/ETAT_2026-12-11.md`.
 
 ## Documents
 

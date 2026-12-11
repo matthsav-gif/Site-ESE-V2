@@ -54,6 +54,7 @@ Voir [toutes les références](${site}/references/). Études de cas détaillées
 - [Le régisseur général événementiel : rôle, renfort à la journée](${site}/guides/regisseur-general-evenementiel/)
 - [Le design lumière événementiel : du brief au plan feux](${site}/guides/design-lumiere-evenementiel/)
 - [Le stage manager événementiel : conduites, timing, coulisses](${site}/guides/stage-manager-evenementiel/)
+- [Le renfort technique à la journée : quand en prendre un, ce qu'il faut préparer, comment il s'intègre](${site}/guides/renfort-technique-evenementiel/)
 - [Le plan d'implantation d'un événement : ce qu'il montre, qui s'en sert, quand le faire, ce qu'il faut fournir](${site}/guides/plan-implantation-evenement/)
 - [Le synoptique technique d'un événement : électrique, audio, vidéo, réseau, différence avec le plan d'implantation](${site}/guides/synoptique-technique-evenement/)
 

@@ -21,7 +21,8 @@ Mise à jour : 11 décembre 2026. Site : https://ese-techsolutions.com
 | 10/12 | Guide « Le synoptique technique d'un événement » (FR + EN), par la tâche mensuelle v2 |
 | 11/12 | Liens internes avec barre finale (39 doublons d'adresse), maillage vers les guides et le Journal, données structurées des pages contact, à propos, index et articles, guide régisseur général renforcé (PR 8, en ligne le 11/12, redirections 308 contrôlées en production) |
 | 11/12 | Guide « Le plan d'implantation d'un événement » (FR + EN), guide stage manager renforcé (conduite, show, différence avec le régisseur plateau), colonne Guides dans le pied de page : chaque guide FR et EN relié depuis toutes les pages (PR 9, en ligne le 11/12, contrôlée en production, IndexNow 200) |
-| 11/12 | Flux RSS du Journal de terrain (`/journal/rss.xml`), déclaré dans l'en-tête des pages FR et dans `llms.txt`, alimenté automatiquement par le tableau du Journal (branche `rss-journal-2026-12-11`, à fusionner) |
+| 11/12 | Flux RSS du Journal de terrain (`/journal/rss.xml`), déclaré dans l'en-tête des pages FR et dans `llms.txt`, alimenté automatiquement par le tableau du Journal (PR 10, à fusionner) |
+| 11/12 | Guide « Le renfort technique à la journée » (FR + EN), relié depuis les guides régie et stage manager et le pied de page (branche `guide-renfort-2026-12-11`, à fusionner après la PR 10) |
 
 ## À faire sans décision
 
@@ -29,7 +30,7 @@ Mise à jour : 11 décembre 2026. Site : https://ese-techsolutions.com
 |---|---|---|
 | 1 | Search Console, mi-janvier : le motif « autre page avec canonique » doit baisser, demander la validation | 10 min |
 | 2 | Pages anglaises « détectées, non indexées » (20) : les guides EN sont désormais reliés depuis toutes les pages anglaises ; en janvier, relever celles qui restent hors index et leur ajouter du contenu propre | 30 min |
-| 3 | Prochains guides, dans l'ordre : renfort technique à la journée, budget technique d'un événement, événement en plein air (la tâche mensuelle les reprend) | 1 h chacun |
+| 3 | Prochains guides, dans l'ordre : budget technique d'un événement, événement en plein air (la tâche mensuelle les reprend) | 1 h chacun |
 
 ## En attente d'une décision
 
