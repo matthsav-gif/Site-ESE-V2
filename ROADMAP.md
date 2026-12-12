@@ -4,7 +4,7 @@ Mise à jour : 11 décembre 2026. Site : https://ese-techsolutions.com
 
 ## État
 
-- 76 pages en ligne (FR et EN), 10 guides, 9 articles du Journal, flux RSS. État détaillé : `../ETAT_2026-12-11.md` dans la Dropbox. (FR et EN), plus la visite 3D du FDL sur une adresse non indexée.
+- 78 pages en ligne (FR et EN), 11 guides, 9 articles du Journal, flux RSS. État détaillé : `../ETAT_2026-12-11.md` dans la Dropbox. (FR et EN), plus la visite 3D du FDL sur une adresse non indexée.
 - Audit de novembre soldé : les 14 constats sont traités (`AUDIT-5.2.md`).
 - Google, relevé du 11 décembre : page 1 sur les quatre requêtes suivies (2e direction technique, 3e régie générale, 2e notice de sécurité, 3e stage manager, contre 4e le 1er). Le guide synoptique est 1er sur sa requête un jour après sa mise en ligne. Détail dans `ese-journaux/visibilite-ia.md`.
 - Search Console (28 jours au 09/12) : 67 clics, 4 700 impressions, position moyenne 10,7 ; 58 pages indexées ; fils d'Ariane lus (8 valides, 0 erreur).
@@ -26,6 +26,7 @@ Mise à jour : 11 décembre 2026. Site : https://ese-techsolutions.com
 | 11/12 | SOCLE sans ® ni « marque déposée » sur tout le site et dans le PDF des CGV (PR 12) |
 | 11/12 | Passe SEO et IA : llms-full avec guides et Journal, schémas des fiches et de SOCLE, titres repris, IndexNow sur tout le sitemap, indexation demandée pour les nouveaux guides (PR 13) |
 | 12/12 | Guide « Le budget technique d'un événement » (FR + EN) |
+| 12/12 | Guide « Convention et plénière : la technique » (FR + EN) |
 
 ## À faire sans décision
 
@@ -33,7 +34,7 @@ Mise à jour : 11 décembre 2026. Site : https://ese-techsolutions.com
 |---|---|---|
 | 1 | Search Console, mi-janvier : le motif « autre page avec canonique » doit baisser, demander la validation | 10 min |
 | 2 | Pages anglaises « détectées, non indexées » (20) : les guides EN sont désormais reliés depuis toutes les pages anglaises ; en janvier, relever celles qui restent hors index et leur ajouter du contenu propre | 30 min |
-| 3 | Prochains guides, dans l'ordre : événement en plein air, concert en stade (étapes techniques), convention et plénière (la tâche mensuelle les reprend) | 1 h chacun |
+| 3 | Prochains guides, dans l'ordre : événement en plein air, concert en stade (étapes techniques), défilé de mode (la tâche mensuelle les reprend) | 1 h chacun |
 
 ## En attente d'une décision
 
