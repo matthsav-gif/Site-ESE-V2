@@ -54,6 +54,7 @@ Voir [toutes les références](${site}/references/). Études de cas détaillées
 - [Le régisseur général événementiel : rôle, renfort à la journée](${site}/guides/regisseur-general-evenementiel/)
 - [Le design lumière événementiel : du brief au plan feux](${site}/guides/design-lumiere-evenementiel/)
 - [Le stage manager événementiel : conduites, timing, coulisses](${site}/guides/stage-manager-evenementiel/)
+- [Convention et plénière, la technique : son, lumière, vidéo, régie, conduite, dans quel ordre](${site}/guides/convention-pleniere-technique/)
 - [Le budget technique d'un événement : les postes, comment le construire et le suivre](${site}/guides/budget-technique-evenement/)
 - [Le renfort technique à la journée : quand en prendre un, ce qu'il faut préparer, comment il s'intègre](${site}/guides/renfort-technique-evenementiel/)
 - [Le plan d'implantation d'un événement : ce qu'il montre, qui s'en sert, quand le faire, ce qu'il faut fournir](${site}/guides/plan-implantation-evenement/)
