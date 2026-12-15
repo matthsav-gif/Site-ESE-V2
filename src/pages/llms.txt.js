@@ -63,6 +63,7 @@ Voir [toutes les références](${site}/references/). Études de cas détaillées
 ## Journal de terrain (retours d'exploitation)
 
 Flux RSS : ${site}/journal/rss.xml
+- [Plan d'implantation : les questions de montage à régler avant le camion](${site}/journal/plan-implantation-questions-montage/)
 - [Fiche technique et arbitrages : tout se négocie avant le montage](${site}/journal/fiche-technique-arbitrage-amont/)
 - [Design lumière et plan : points d'accroche, encodage, repérage du site](${site}/journal/plan-juste-design-lumiere/)
 - [Accès, quai et premier jour de montage : plan d'accès, phasage, feuille de la veille](${site}/journal/acces-quai-premier-jour-montage/)

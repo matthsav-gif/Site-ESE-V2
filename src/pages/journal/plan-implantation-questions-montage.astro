@@ -1,0 +1,57 @@
+---
+import GuidePage from "../../components/v3/GuidePage.astro";
+const faq = [
+  ["Quand faut-il valider le plan d'implantation ?", "Avant l'arrivée du matériel, avec les bonnes personnes autour de la table : les prestataires, la sécurité et le lieu. Une fois le camion à quai, chaque question sans réponse se paie en temps d'équipe."],
+  ["Qui détient la version du plan qui fait foi ?", "Une personne identifiée, et une seule version à jour, partagée par tous ceux qui montent. Si deux équipes travaillent sur deux versions, l'écart se découvre au moment de poser."],
+  ["Que vérifier avant de monter une soirée d'entreprise ?", "La puissance disponible, l'accès pour le matériel, les horaires du lieu et la sécurité du public. Les questions sont les mêmes que sur un autre événement, avec moins de temps pour y répondre et des lieux qui ne sont pas toujours faits pour ça."],
+];
+---
+<GuidePage
+  label="Journal de terrain"
+  title="« Où je le pose ? » : le plan avant le camion · ESE"
+  description="Où poser, où brancher, quelle zone laisser libre : les questions de montage se règlent sur un plan d'implantation validé avant l'arrivée du matériel. Retour de terrain d'ESE."
+  kicker="Journal de terrain · Décembre 2026"
+  h1="« Où je le pose ? »<br>Le plan avant le camion"
+  maj="2026-12-15"
+  answer="Sur un montage, chaque question sans réponse se paie en temps d'équipe : où poser la structure, par où passent les câbles, où se brancher, quelle zone laisser libre. Un plan d'implantation validé avant l'arrivée du matériel règle ces questions une fois, avec les prestataires, la sécurité et le lieu. Il n'en existe qu'une version à jour, et elle sert d'abord à ceux qui montent. C'est vrai pour un grand site comme pour une soirée d'entreprise préparée en peu de temps."
+  faq={faq}
+  cta="Préparer votre implantation"
+  ctaHref="/contact?type=bureau-etudes"
+  related={[["Le plan d'implantation d'un événement", "/guides/plan-implantation-evenement"], ["Deux camions, une porte : le montage se joue la veille", "/journal/acces-quai-premier-jour-montage"], ["« C'est écrit dans la fiche » : tout se négocie avant", "/journal/fiche-technique-arbitrage-amont"]]}
+>
+  <h2>Deux questions qui arrêtent une équipe</h2>
+  <p>« Où je le pose ? » « Ça se branche où ? » Ces deux phrases n'ont rien d'anormal. Le problème, c'est le moment où elles arrivent : quand le matériel est déjà sur site et que l'équipe attend la réponse pour continuer.</p>
+  <p>Prises une par une, ces questions semblent petites. Mais pendant que quelqu'un cherche la réponse, personne n'avance. Et une réponse donnée dans l'urgence peut gêner l'équipe suivante.</p>
+
+  <h2>Ce que le plan doit avoir réglé</h2>
+  <p>Un plan d'implantation utile répond à ces questions une fois, avant l'arrivée du matériel :</p>
+  <ul>
+    <li>où se pose chaque structure ;</li>
+    <li>par où passent les câbles ;</li>
+    <li>où se prend l'alimentation, et quelle puissance est disponible ;</li>
+    <li>par où entre le matériel ;</li>
+    <li>quelle zone reste libre, et doit le rester.</li>
+  </ul>
+  <p>Le dernier point est le plus facile à oublier. Sur un site, un espace vide ressemble vite à un espace de stockage. S'il doit rester dégagé, le plan doit le dire clairement.</p>
+
+  <h2>Une seule version, pour ceux qui montent</h2>
+  <p>Un plan n'est pas seulement un document à faire valider. Il doit servir à ceux qui ont les mains dans le montage. Cela suppose une seule version, à jour, partagée par les prestataires, la sécurité et le lieu.</p>
+  <p>La question à poser avant chaque montage tient en une ligne : qui détient la version du plan qui fait foi ? Si la réponse hésite, il vaut mieux la régler avant de charger les camions.</p>
+
+  <h2>La prévention se dessine en même temps</h2>
+  <p>Une contrainte détectée trop tard peut bloquer une installation déjà montée. C'est la raison pour laquelle les risques s'identifient en conception, dès les premiers arbitrages, quand on peut encore chercher une disposition adaptée sans rien démonter.</p>
+  <p>Sécuriser sans freiner, c'est cela : la prévention utile se prépare en même temps que la production, sur le même plan, pas dans un document qui arrive après.</p>
+
+  <h2>Le cas des soirées d'entreprise</h2>
+  <p>Décembre est la saison des soirées d'entreprise. Les délais sont souvent courts et les lieux ne sont pas toujours faits pour accueillir de la technique. Puissance disponible, accès pour le matériel, horaires du lieu, sécurité du public : les questions sont les mêmes qu'ailleurs, avec moins de temps pour y répondre.</p>
+  <p>Raison de plus pour les poser tôt. Une soirée réussie est une soirée dont personne ne voit la technique. Du renfort ponctuel à la direction technique complète, nous les préparons comme le reste.</p>
+
+  <p>À retenir avant votre prochain montage :</p>
+  <ul>
+    <li>le plan est validé avant l'arrivée du matériel, pas pendant le déchargement ;</li>
+    <li>les prestataires, la sécurité et le lieu travaillent sur la même version ;</li>
+    <li>on sait qui détient la version qui fait foi ;</li>
+    <li>les zones à laisser libres sont dessinées, pas sous-entendues ;</li>
+    <li>la puissance, les accès et les horaires du lieu sont vérifiés en premier quand le délai est court.</li>
+  </ul>
+</GuidePage>
