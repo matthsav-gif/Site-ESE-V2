@@ -157,7 +157,7 @@ export const METIER_DATA = {
       "Event production management: corporate, cultural, agencies",
       "Performing arts & live production management: producers, festivals, venues",
       "Festival & outdoor stage management",
-      "Venue & cultural venue production management: on-call or annual retainer",
+      "Venue & cultural venue production management: monthly retainer",
       "Tour production management",
       "Set design, exhibition & museography production management",
     ],

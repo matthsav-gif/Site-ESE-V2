@@ -13,7 +13,7 @@ const tx = en ? {
   formats: ["Day-rate support", "Targeted mission", "Full production", "Year-round support"],
   f: { type: "Services needed (one or more)", fmt: "Format", date: "Event date or period", dateph: "e.g. 12 June 2027, spring 2027", ech: "Timeframe", prenom: "First name", nom: "Last name", soc: "Company", email: "Email", tel: "Phone", msg: "Your project", opt: "Optional", ph: "Type of event, venue, audience size, what you need from us, where you stand", req: "required", send: "Send my request", note: "No budget required. A few lines are enough. Got drawings? We send you a secure upload link after our first exchange.", rgpd: "The information collected through this form is used only to reply to your request." },
   ok: (p, t) => `Thank you ${p}. ESE will get back to you shortly${t ? ` about your “${t}” project` : ""}.`,
-  err: "Something went wrong. Please try again or write to secretariat@ese-techsolutions.com.", fk: "FAQ", ft: "Before<br>you write",
+  err: ["Your request could not be sent. Nothing is lost: ", "send it by email in one click", ", or write to secretariat@ese-techsolutions.com."], fk: "FAQ", ft: "Before<br>you write",
 } : {
   top: ["Contact", "Réponse sous 48 h ouvrées"], k: "Production / Métiers / Terrain", h1: "Parlons de ce<br>qu'il vous faut",
   s: "Une mission d'un jour, un dossier à préparer, une production en développement ou un besoin d'équipe ?", l: "Décrivez simplement votre situation. Nous vous orienterons vers un périmètre de travail adapté.",
@@ -21,7 +21,7 @@ const tx = en ? {
   types: ["Direction technique", "Bureau d'études & notes de calcul", "Design lumière", "Régie générale", "Stage management", "Expertise sécurité", "Je ne sais pas encore"],
   formats: ["Renfort à la journée", "Mission ciblée", "Production complète", "Accompagnement à l'année"],
   f: { type: "Prestations souhaitées (une ou plusieurs)", fmt: "Format", date: "Date ou période de l'événement", dateph: "ex. 12 juin 2027, printemps 2027", ech: "Échéance", prenom: "Prénom", nom: "Nom", soc: "Structure", email: "Email", tel: "Téléphone", msg: "Votre projet", opt: "Facultatif", ph: "Type d'événement, lieu, jauge, ce que vous attendez de nous, où vous en êtes", req: "requis", send: "Envoyer ma demande", note: "Pas de budget demandé. Quelques lignes suffisent. Vous avez des plans ? Nous vous envoyons un lien de dépôt sécurisé après le premier échange.", rgpd: "Les informations recueillies via ce formulaire sont utilisées uniquement pour répondre à votre demande." },
-  ok: null, err: "Une erreur est survenue. Merci de réessayer ou d'écrire à secretariat@ese-techsolutions.com.", fk: "Questions fréquentes", ft: "Avant<br>d'écrire",
+  ok: null, err: ["L'envoi n'a pas abouti. Votre demande n'est pas perdue : ", "envoyez-la par e-mail en un clic", ", ou écrivez à secretariat@ese-techsolutions.com."], fk: "Questions fréquentes", ft: "Avant<br>d'écrire",
 };
 const faq = FAQ3[lang];
 ---
@@ -71,7 +71,7 @@ const faq = FAQ3[lang];
   </div></section>
 </BaseLayout>
 
-<script define:vars={{ lang, okFr: null, errMsg: tx.err }}>
+<script define:vars={{ lang, okFr: null, errMsg: tx.err, mail: CONTACT.email }}>
   const form = document.getElementById("contact-form");
   const TYPE_MAP = lang === "en"
     ? { "direction-technique": 0, "bureau-etudes": 1, "design-lumiere": 2, "regie-generale": 3, "stage-management": 4, "expertise-securite": 5 }
@@ -110,8 +110,23 @@ const faq = FAQ3[lang];
       note.classList.remove("is-hidden");
       note.scrollIntoView({ block: "center" });
     };
+    // Secours si l'envoi échoue : un e-mail déjà rempli avec les réponses du formulaire, envoyé par le visiteur lui-même.
+    const showError = () => {
+      const val = (id) => document.getElementById(id).value.trim();
+      const lab = (id) => form.querySelector(`label[for="${id}"]`).textContent.replace("*", "").trim();
+      const fmt = form.querySelector('input[name="format"]:checked');
+      const lines = [type.value, fmt ? "Format : " + fmt.value : ""];
+      ["f-date", "f-prenom", "f-nom", "f-soc", "f-email", "f-tel"].forEach((id) => { if (val(id)) lines.push(lab(id) + " : " + val(id)); });
+      // Message coupé à 1 200 signes : au-delà, certaines messageries refusent le lien.
+      if (val("f-msg")) lines.push("", val("f-msg").slice(0, 1200));
+      const a = document.createElement("a");
+      a.href = "mailto:" + mail + "?subject=" + encodeURIComponent(form.elements._subject.value) + "&body=" + encodeURIComponent(lines.filter((l, i) => l || i > 1).join("\r\n"));
+      a.textContent = errMsg[1];
+      a.style.textDecoration = "underline";
+      document.getElementById("fmsg").replaceChildren(errMsg[0], a, errMsg[2]);
+    };
     const endpoint = form.dataset.endpoint;
-    if (!endpoint) { document.getElementById("fmsg").textContent = errMsg; return; }
+    if (!endpoint) { showError(); return; }
     // Plusieurs prestations cochées : envoyées en un seul champ, pour qu'aucune ne se perde dans l'e-mail reçu.
     const data = new FormData(form);
     data.set("prestations", type.value);
@@ -121,7 +136,7 @@ const faq = FAQ3[lang];
     try {
       const res = await fetch(endpoint, { method: "POST", headers: { Accept: "application/json" }, body: data });
       unlock();
-      if (res.ok) { showSuccess(); window.va?.("event", { name: "Demande de devis envoyée", data: { prestations: type ? type.value.slice(0, 200) : "" } }); } else document.getElementById("fmsg").textContent = errMsg;
-    } catch (err) { unlock(); document.getElementById("fmsg").textContent = errMsg; }
+      if (res.ok) { showSuccess(); window.va?.("event", { name: "Demande de devis envoyée", data: { prestations: type ? type.value.slice(0, 200) : "" } }); } else showError();
+    } catch (err) { unlock(); showError(); }
   });
 </script>

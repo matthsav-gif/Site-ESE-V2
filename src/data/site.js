@@ -157,7 +157,7 @@ export const METIER_DATA = {
       "Régie générale événementiel : corporate, culturel, agences",
       "Régie générale spectacle vivant & live : producteurs, festivals, salles",
       "Stage management festival & outdoor",
-      "Régie de site & de lieu culturel : astreinte ou forfait annuel",
+      "Régie de site & de lieu culturel : forfait mensuel",
       "Régie de tournée",
       "Régie scénographique, expo & muséo",
     ],

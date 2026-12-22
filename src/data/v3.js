@@ -95,10 +95,10 @@ export const METIER_V3 = {
     "bureau-etudes": {
       liv: ["Notes de calcul", "Plans d'implantation", "Plans de rigging", "Synoptiques", "Dossiers techniques", "Fichiers MVR et modélisation 3D"],
       when: ["Une structure, un pont ou un écran doit être accroché et il faut le justifier.", "Le bureau de contrôle ou la commission demande un plan ou une note.", "Un prestataire a besoin d'un synoptique ou d'un plan d'implantation propre."],
-      lead: "Plans, synoptiques, études et notes de calcul : nous produisons les documents qui permettent de valider un dispositif avant son montage. Les notes de calcul de structure sont vérifiées et signées par un ingénieur structure partenaire.",
+      lead: "Plans, synoptiques, études et notes de calcul : nous produisons les documents qui permettent de valider un dispositif avant son montage. Les notes de calcul de structure se font sur étude, avec un ingénieur structure partenaire.",
       body: ["Structures scéniques, charges suspendues, ponts, tours, écrans, gradins : chaque élément monté sur un site doit être justifié. Nous modélisons les configurations, calculons les efforts et produisons des notes lisibles par les bureaux de contrôle, les exploitants et les prestataires.",
              "Le bureau d'études intervient en amont d'une production ou en appui ponctuel : une note de calcul pour une accroche, un plan d'implantation pour une commission, un synoptique pour un prestataire."],
-      perim: ["Notes de calcul de structures et de charges suspendues (Braceworks, MVR).", "Descentes de charges, lestage, ancrages et prise au vent.", "Plans d'implantation et plans techniques Vectorworks.", "Synoptiques électriques, audio, vidéo et réseau (ConnectCAD).", "Études de faisabilité et dossiers techniques pour bureaux de contrôle et commissions.", "Interface avec les ingénieurs structure et les bureaux de contrôle.", "Notes de calcul signées par un ingénieur structure partenaire."],
+      perim: ["Notes de calcul de structures et de charges suspendues (Braceworks, MVR).", "Descentes de charges, lestage, ancrages et prise au vent.", "Plans d'implantation et plans techniques Vectorworks.", "Synoptiques électriques, audio, vidéo et réseau (ConnectCAD).", "Études de faisabilité et dossiers techniques pour bureaux de contrôle et commissions.", "Interface avec les ingénieurs structure et les bureaux de contrôle.", "Notes de calcul de structure, sur étude, avec un ingénieur structure partenaire."],
       opsT: "Livrables", ops: ["Notes de calcul", "Plans d'implantation", "Plans de rigging", "Synoptiques", "Dossiers techniques", "Études de faisabilité", "Modélisation 3D", "Fichiers MVR"],
       cta: "Demander une note de calcul ou une étude" },
     "design-lumiere": {
@@ -153,10 +153,10 @@ export const METIER_V3 = {
     "bureau-etudes": {
       liv: ["Calculation notes", "Site layouts", "Rigging plots", "Schematics", "Technical files", "MVR files and 3D models"],
       when: ["A structure, truss or screen must be rigged and needs to be justified.", "The inspection body or safety commission asks for a drawing or a note.", "A supplier needs a clean schematic or layout."],
-      lead: "Drawings, schematics, studies and calculation notes: we produce the documents that validate a set-up before it is built. Structural calculation notes are checked and signed by a partner structural engineer.",
+      lead: "Drawings, schematics, studies and calculation notes: we produce the documents that validate a set-up before it is built. Structural calculation notes are quoted case by case, with a partner structural engineer.",
       body: ["Stage structures, suspended loads, trusses, towers, screens, grandstands: every element built on site must be justified. We model the configurations, calculate the forces and produce notes that inspection bodies, venue operators and suppliers can read.",
              "The engineering office works upstream of a production or as one-off support: a calculation note for a rigging point, a layout for a safety commission, a schematic for a supplier."],
-      perim: ["Calculation notes for structures and suspended loads (Braceworks, MVR).", "Load paths, ballast, anchoring and wind loading.", "Vectorworks layouts and technical drawings.", "Power, audio, video and network schematics (ConnectCAD).", "Feasibility studies and technical files for inspection bodies and commissions.", "Interface with structural engineers and inspection bodies.", "Calculation notes signed by a partner structural engineer."],
+      perim: ["Calculation notes for structures and suspended loads (Braceworks, MVR).", "Load paths, ballast, anchoring and wind loading.", "Vectorworks layouts and technical drawings.", "Power, audio, video and network schematics (ConnectCAD).", "Feasibility studies and technical files for inspection bodies and commissions.", "Interface with structural engineers and inspection bodies.", "Structural calculation notes, quoted case by case, with a partner structural engineer."],
       opsT: "Deliverables", ops: ["Calculation notes", "Layouts", "Rigging plots", "Schematics", "Technical files", "Feasibility studies", "3D modelling", "MVR files"],
       cta: "Request a calculation note or a study" },
     "design-lumiere": {
@@ -325,7 +325,7 @@ export const OFFRE = {
     how: [["Renfort à la journée", "Un régisseur, un stage manager ou un directeur technique pour quelques jours, au sein de votre équipe."],
           ["Mission ciblée", "Un livrable précis : une note de calcul, une notice de sécurité, un plan feux, un plan d'implantation."],
           ["Production complète", "Nous prenons la technique en charge, de la conception jusqu'à la restitution du lieu."],
-          ["Accompagnement à l'année", "Direction technique, régie de site ou gouvernance sécurité, en forfait ou en astreinte."]],
+          ["Accompagnement à l'année", "Direction technique ou régie de site, au forfait mensuel."]],
     cta: "Décrire votre besoin",
     secK: "Notre différence", secT: "Technique et sécurité<br>dans la même équipe.",
     secL: "Sur la plupart des projets, la technique et la sécurité sont confiées à des interlocuteurs différents, qui se découvrent en commission. Chez ESE, les deux sont pensées ensemble dès le premier plan.",
@@ -339,7 +339,7 @@ export const OFFRE = {
     how: [["Day-rate support", "A production manager, stage manager or technical director for a few days, within your team."],
           ["Targeted mission", "One specific deliverable: a calculation note, a fire safety report, a lighting plot, a layout."],
           ["Full production", "We take charge of the technical side, from design to venue hand-back."],
-          ["Year-round support", "Technical direction, site management or safety governance, on retainer or on call."]],
+          ["Year-round support", "Technical direction or site management, on a monthly retainer."]],
     cta: "Describe your need",
     secK: "What sets us apart", secT: "Technical and safety<br>in one team.",
     secL: "On most projects, technical and safety are handled by different people who first meet at the safety commission. At ESE, both are designed together from the very first drawing.",
