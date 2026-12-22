@@ -8,7 +8,7 @@ export const CONTACT = {
   adresse2: "75001 Paris",
   linkedinEntreprise: "https://www.linkedin.com/company/event-safety-engineering/",
   linkedinMatthieu: "https://www.linkedin.com/in/matthieu-savatier/",
-  socle: "https://socle.example", // ⚠ URL site SOCLE dédié à confirmer
+  socle: "https://socle.ese-techsolutions.com",
   cobel: "https://www.cobel.fr/",
   // Endpoint d'envoi du formulaire (Formspree / Resend / backend).
   // Laisser vide = mode démo (validation + message de confirmation sans envoi réel).
