@@ -3,6 +3,10 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Poster from "./Poster.astro";
 import Keys from "./Keys.astro";
 import MetierCard from "./MetierCard.astro";
+import EntreesBesoin from "./EntreesBesoin.astro";
+import MissionCarte from "./MissionCarte.astro";
+import MissionStyle from "./MissionStyle.astro";
+import { ENTREES_PAR_BESOIN, MISSIONS_DOCUMENTEES } from "../../data/parcours.js";
 import RefRows from "./RefRows.astro";
 import Strip from "./Strip.astro";
 import ContactBanner from "../ContactBanner.astro";
@@ -76,9 +80,9 @@ const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity
         <a href={`${b}/contact`} class="btn btn-line">{L.nav.cta} →</a>
       </div>
     </div>
-    <nav class="wrap temps" aria-label={en ? "The five stages of a production" : "Les cinq temps d'une production"}>
+    {ENTREES_PAR_BESOIN ? <EntreesBesoin lang={lang} base={b} /> : <nav class="wrap temps" aria-label={en ? "The five stages of a production" : "Les cinq temps d'une production"}>
       {L.temps.map(([t, n]) => <a href={`${b}/methodes-partenariats#t${n}`}><b>{t}</b><span>{n}</span></a>)}
-    </nav>
+    </nav>}
   </section>
 
   <section class="poster portes-sec">
@@ -104,7 +108,7 @@ const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity
         <div><p class="kick">{tx.mk}</p><h2 class="hl md" style="margin-top:30px" set:html={dt(tx.mt)}></h2></div>
         <div><p class="lede">{tx.ml}</p><a href={`${b}/metiers`} class="arrow" style="margin-top:26px">{tx.mlink} <i>→</i></a></div>
       </div>
-      <div class="cards4">{M.map((m) => <MetierCard m={m} base={b} />)}</div>
+      <div class="cards4">{MISSIONS_DOCUMENTEES && <MissionStyle />}{M.map((m) => MISSIONS_DOCUMENTEES ? <MissionCarte m={m} base={b} lang={lang} /> : <MetierCard m={m} base={b} />)}</div>
     </div>
   </section>
 

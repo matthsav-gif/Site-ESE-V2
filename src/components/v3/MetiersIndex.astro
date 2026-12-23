@@ -3,6 +3,9 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Poster from "./Poster.astro";
 import Keys from "./Keys.astro";
 import MetierCard from "./MetierCard.astro";
+import MissionCarte from "./MissionCarte.astro";
+import MissionStyle from "./MissionStyle.astro";
+import { MISSIONS_DOCUMENTEES } from "../../data/parcours.js";
 import Strip from "./Strip.astro";
 import ContactBanner from "../ContactBanner.astro";
 import Offre from "./Offre.astro";
@@ -29,7 +32,7 @@ const tx = en ? {
     <Keys items={tx.keys} title={L.keysTitle} />
   </Poster>
   <section class="poster" style="padding-top:20px"><div class="wrap" style="display:block">
-    <div class="cards4">{METIERS3[lang].map((m) => <MetierCard m={m} base={b} hl={2} />)}</div>
+    <div class="cards4">{MISSIONS_DOCUMENTEES && <MissionStyle />}{METIERS3[lang].map((m) => MISSIONS_DOCUMENTEES ? <MissionCarte m={m} base={b} hl={2} lang={lang} /> : <MetierCard m={m} base={b} hl={2} />)}</div>
     <Strip left={en ? "ESE — Our services" : "ESE — Nos métiers"} />
   </div></section>
   <Offre lang={lang} />

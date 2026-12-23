@@ -1,0 +1,15 @@
+---
+// ES2 : une carte métier et, dessous, une mission déjà publiée. Sans mission documentée, la carte reste telle quelle.
+import MetierCard from "./MetierCard.astro";
+import { MISSIONS, LIBELLES } from "../../data/parcours.js";
+const { m, base = "", hl = 3, lang = "fr" } = Astro.props;
+const x = MISSIONS[lang][m.slug]; const l = LIBELLES[lang];
+---
+<div class="mpaire">
+  <MetierCard m={m} base={base} hl={hl} />
+  {x && <div class="mission">
+    <p class="mt"><small>{l.mission}</small>{x[1]}</p>
+    <dl><div><dt>{l.contrainte}</dt><dd>{x[2]}</dd></div><div><dt>{l.role}</dt><dd>{x[3]}</dd></div></dl>
+    <p class="ml"><a href={`${base}/references/${x[0]}`} aria-label={`${l.voir} : ${x[1]}`}>{l.voir} <i aria-hidden="true">→</i></a><a href={`${base}/contact?type=${m.slug}`} aria-label={`${l.devis} : ${m.t}`}>{l.devis} <i aria-hidden="true">→</i></a></p>
+  </div>}
+</div>
