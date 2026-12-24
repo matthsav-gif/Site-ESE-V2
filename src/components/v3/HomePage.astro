@@ -6,7 +6,8 @@ import MetierCard from "./MetierCard.astro";
 import EntreesBesoin from "./EntreesBesoin.astro";
 import MissionCarte from "./MissionCarte.astro";
 import MissionStyle from "./MissionStyle.astro";
-import { ENTREES_PAR_BESOIN, MISSIONS_DOCUMENTEES } from "../../data/parcours.js";
+import EntreesMetier from "./EntreesMetier.astro";
+import { ENTREES_PAR_BESOIN, ENTREES_PAR_METIER, MISSIONS_DOCUMENTEES } from "../../data/parcours.js";
 import RefRows from "./RefRows.astro";
 import Strip from "./Strip.astro";
 import ContactBanner from "../ContactBanner.astro";
@@ -84,6 +85,7 @@ const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity
       {L.temps.map(([t, n]) => <a href={`${b}/methodes-partenariats#t${n}`}><b>{t}</b><span>{n}</span></a>)}
     </nav>}
   </section>
+  {ENTREES_PAR_METIER && <EntreesMetier lang={lang} base={b} />}
 
   <section class="poster portes-sec">
     <div class="wrap" style="display:block">
