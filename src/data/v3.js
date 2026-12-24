@@ -451,8 +451,8 @@ export const FICHES = {
 
 /* Avec Impact Événement (salarié 2017-2023, puis missions ESE pour Impact) */
 export const IMPACT = {
-  fr: { k: "Avec Impact Événement", t: "Dix ans aux côtés<br>des grandes marques.", l: "Avant de fonder ESE, Matthieu Savatier a coordonné de grandes productions chez Impact Événement. ESE poursuit aujourd'hui cette collaboration sur de nombreuses opérations.",
+  fr: { k: "Avec Impact Événement", t: "Dix ans aux côtés<br>des grandes marques.", l: "Avant la création d'ESE, son fondateur a coordonné de grandes productions chez Impact Événement. ESE poursuit aujourd'hui cette collaboration sur de nombreuses opérations.",
     items: ["Finale UEFA Champions League 2022 · show d'ouverture", "Défilés Louis Vuitton Homme et Femme", "Paris Peace Forum", "Présidence française du Conseil de l'UE", "Game of Thrones Exhibition", "VivaTech · stands LVMH, BNP Paribas, Alibaba", "Chanel Haute Joaillerie", "Valentino", "Porsche · Le Mans, Rétromobile", "Volvo · reveal", "L'Oréal", "Snapchat", "Ardian · Opéra Garnier", "Jardin Suspendu"] },
-  en: { k: "With Impact Événement", t: "Ten years alongside<br>major brands.", l: "Before founding ESE, Matthieu Savatier coordinated major productions at Impact Événement. ESE continues this collaboration today on many operations.",
+  en: { k: "With Impact Événement", t: "Ten years alongside<br>major brands.", l: "Before ESE was created, its founder coordinated major productions at Impact Événement. ESE continues this collaboration today on many operations.",
     items: ["UEFA Champions League Final 2022 · opening show", "Louis Vuitton Men's and Women's shows", "Paris Peace Forum", "French Presidency of the Council of the EU", "Game of Thrones Exhibition", "VivaTech · LVMH, BNP Paribas, Alibaba stands", "Chanel High Jewellery", "Valentino", "Porsche · Le Mans, Rétromobile", "Volvo · reveal", "L'Oréal", "Snapchat", "Ardian · Opéra Garnier", "Jardin Suspendu"] },
 };
