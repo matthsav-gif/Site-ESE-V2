@@ -75,6 +75,13 @@ await essai("six cartes au clavier, dans l'ordre carte, mission, devis", async (
   const p = await page({ viewport: { width: 1440, height: 900 } }); await p.goto(U + "/metiers"); await p.locator(".mpaire .mcard").first().focus(); const v = [];
   for (let i = 0; i < 16; i++) { v.push(await p.evaluate(() => document.activeElement.closest(".mpaire") ? 1 : 0)); await p.keyboard.press("Tab"); }
   vrai(v.every(Boolean), "ordre : " + v.join("")); });
+await essai("en-tête de 320 à 820 : logo, langue et menu entiers, sans chevauchement (FR, EN, contact)", async () => {
+  for (const w of [320, 340, 360, 375, 390, 414, 768, 820]) for (const u of ["/", "/en", "/contact"]) {
+    const p = await page({ viewport: { width: w, height: 800 } }); await p.goto(U + u);
+    const [l, g, m] = await p.evaluate(() => [".hdr .lockup span", ".hdr .lang", ".hdr .menu-btn"].map((s) => { const e = document.querySelector(s), b = e.getBoundingClientRect(); return [b.left, b.left + Math.max(b.width, e.scrollWidth)]; }));
+    vrai(l[1] <= g[0] + 1 && g[1] <= m[0] + 1 && m[1] <= w, `${u} à ${w} : ${JSON.stringify([l, g, m])}`); await p.context().close();
+  }
+});
 await essai("aucun débordement à 360, 820 et 1024, accueil et métiers", async () => {
   for (const w of [360, 820, 1024]) for (const u of ["/", "/en", "/metiers"]) { const p = await page({ viewport: { width: w, height: 800 } }); await p.goto(U + u); vrai(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), w + " " + u); await p.context().close(); }
 });

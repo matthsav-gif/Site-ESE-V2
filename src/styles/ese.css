@@ -593,3 +593,6 @@ button.ref{width:100%;text-align:left;background:none;border:0;border-bottom:1px
 .door .arrow i{color:#7d97ff}
 .door:hover .arrow i{color:#fff}
 @media (max-width:820px){.hero .side .side-links a{min-height:44px;display:flex;align-items:center}}
+/* « EN » reste visible sur téléphone (version anglaise complète) : l'en-tête se resserre, et sous 390 px le sous-titre du logo laisse la place au menu. */
+@media (max-width:820px){.hdr .wrap{gap:8px}.hdr .right{gap:6px}}
+@media (max-width:389px){.hdr .lockup small{display:none}}
