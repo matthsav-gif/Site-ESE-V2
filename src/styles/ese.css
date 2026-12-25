@@ -596,3 +596,8 @@ button.ref{width:100%;text-align:left;background:none;border:0;border-bottom:1px
 /* « EN » reste visible sur téléphone (version anglaise complète) : l'en-tête se resserre, et sous 390 px le sous-titre du logo laisse la place au menu. */
 @media (max-width:820px){.hdr .wrap{gap:8px}.hdr .right{gap:6px}}
 @media (max-width:389px){.hdr .lockup small{display:none}}
+/* Menu d'ordinateur sur une ligne, écarts réduits sous 1300 px ; sur petit téléphone, le menu ouvert garde « Fermer » dégagé. */
+.hdr nav a,.hdr .right .btn,.hdr .lockup small{white-space:nowrap}
+@media (min-width:821px) and (max-width:1300px){.hdr nav{gap:20px;letter-spacing:.1em}}
+@media (min-width:821px) and (max-width:1120px){.hdr .wrap{gap:14px}.hdr nav{gap:12px;letter-spacing:.02em}.hdr .right{gap:12px}.hdr .right .btn{padding:14px 12px;letter-spacing:.04em}.hdr .lockup{gap:10px}.hdr .lockup img{width:42px}.hdr .lockup small{font-size:10px;letter-spacing:0}}
+@media (max-width:389px){.overlay .lockup small{display:none}}
